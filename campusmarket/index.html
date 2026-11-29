@@ -11,125 +11,233 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CampusMarket｜大学生だけのフリマと先輩ノート｜AXIA</title>
-<meta name="description" content="CampusMarket は大学生だけが使えるフリマアプリです。授業で使う教科書を授業名から探せて、学内で受け渡しできます。先輩のノートや情報を共有する掲示板もあります。">
+<title>CampusMarket｜大学生だけのフリマアプリ｜AXIA</title>
+<meta name="description" content="CampusMarket は大学生だけが使えるフリマアプリです。教科書は授業名から探せて、家具・家電は卒業する先輩から。受け渡しはキャンパスで、代金は運営があずかるので安心。登録・出品は無料。">
 <link rel="canonical" href="https://www.officialaxia.com/campusmarket/">
-<link rel="icon" type="image/x-icon" href="/favicon.ico">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/campusmarket/mark.png">
+<link rel="apple-touch-icon" href="/campusmarket/mark.png">
+<meta property="og:title" content="CampusMarket｜大学生だけのフリマアプリ">
+<meta property="og:description" content="教科書も家具・家電も、同じ大学の先輩から。登録・出品は無料。">
+<meta property="og:image" content="https://www.officialaxia.com/campusmarket/ad.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Murecho:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1f2328;--sub:#5f6670;--line:#dde1e5;--gray:#f4f5f6;--accent:#2563eb}
-*{box-sizing:border-box}
-body{margin:0;font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.8;-webkit-text-size-adjust:100%}
-a{color:var(--ink)}
-:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header{background:#fff;border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-header a{color:var(--ink);text-decoration:none}
-.brand{font-weight:700;letter-spacing:.08em}
-header nav{display:flex;align-items:center}
-header nav a{font-size:14px;margin-left:20px;color:var(--sub)}
-header nav a.open{color:#fff;background:var(--accent);font-weight:700;border-radius:4px;padding:6px 14px;white-space:nowrap}
-.hero{background:var(--gray);padding:56px 0 64px;border-bottom:1px solid var(--line)}
-.hero .wrap{display:grid;grid-template-columns:1fr 320px;gap:48px;align-items:center}
-.kind{color:var(--sub);font-size:14px;margin:0 0 10px}
-h1{font-size:clamp(28px,4.4vw,42px);line-height:1.35;margin:0 0 16px}
-.lead{font-size:17px;color:var(--sub);margin:0 0 28px;max-width:32em}
-.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:14px 26px;border-radius:4px;text-decoration:none;margin:0 10px 10px 0;border:1px solid var(--accent)}
-.btn.ghost{background:#fff;color:var(--ink);border-color:var(--ink)}
-/* 出品の見本 */
-.item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 12px 30px rgba(20,30,40,.08)}
-.cover{height:150px;background:#e9edf3;display:grid;place-items:center}
-.book{width:86px;height:118px;background:#fff;border:2px solid var(--ink);border-radius:3px 6px 6px 3px;box-shadow:6px 0 0 -2px #cfd6df;padding:12px 10px;font-size:11px;line-height:1.4;font-weight:700}
-.item .body{padding:14px 16px}
-.item .tag{display:inline-block;font-size:12px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 9px;margin-right:6px}
-.item .t{font-weight:700;margin:8px 0 2px}
-.item .p{font-size:22px;font-weight:700}
-.item .m{font-size:13px;color:var(--sub)}
-section{padding:64px 0}
-h2{font-size:26px;margin:0 0 8px}
-.h2sub{color:var(--sub);margin:0 0 32px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:4px;padding:22px}
-.card h3{font-size:17px;margin:0 0 6px}
-.card p{margin:0;color:var(--sub);font-size:15px}
-.alt{background:var(--gray);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-dl.faq dt{font-weight:700;margin-top:18px}
-dl.faq dd{margin:4px 0 0;color:var(--sub)}
-.cta{background:var(--gray);text-align:center;border-top:1px solid var(--line)}
-footer{background:#fff;border-top:1px solid var(--line);color:var(--sub);font-size:13px;padding:28px 0}
-footer a{color:var(--sub);margin-right:18px}
-@media (max-width:760px){
-  .hero .wrap{grid-template-columns:1fr;gap:28px}
-  .grid{grid-template-columns:1fr}
-  header nav a:not(.keep){display:none}
-  header nav a{margin-left:12px}
-  section{padding:48px 0}
+:root{
+  --blue:#3653e8;
+  --violet:#6a3be0;
+  --yellow:#ffd43b;
+  --green:#4caf50;
+  --orange:#f08c2a;
+  --ink:#1b1f33;
+  --sub:#5c6278;
+  --line:#e3e6f0;
+  --bg:#f5f6fb;
 }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Murecho","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:#fff;line-height:1.85;-webkit-text-size-adjust:100%}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
 
-.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.steps li{display:grid;grid-template-columns:3em 1fr;gap:8px;padding:18px 0;border-bottom:1px solid var(--line)}
-.steps li b{font-size:20px}
-.steps h3{margin:0 0 2px;font-size:17px}
-.steps p{margin:0;color:var(--sub);font-size:15px}
-.prose{max-width:38em}
-.prose p{margin:0 0 14px}
-.by{font-size:14px;color:var(--sub);border-left:3px solid var(--line);padding-left:12px;margin:24px 0 0}
-.free{font-size:14px;color:var(--sub);margin:6px 0 0}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:900;font-size:19px}
+.brand img{width:44px}
+.brand b{color:#3a86c8}.brand i{font-style:normal;color:#6db33f}
+header nav{display:flex;align-items:center}
+header nav .links a{font-size:14px;color:var(--sub);text-decoration:none;margin-right:22px}
+header nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;font-weight:700;text-decoration:none;border-radius:999px;padding:14px 28px;white-space:nowrap;line-height:1.3;font-size:16px;border:2px solid transparent}
+.btn-y{background:var(--yellow);color:var(--ink)}
+.btn-y:hover{background:#ffcb12}
+.btn-b{background:var(--blue);color:#fff}
+.btn-w{border-color:rgba(255,255,255,.6);color:#fff}
+header .btn{padding:8px 18px;font-size:14px}
+
+.hero{background:linear-gradient(140deg,var(--blue) 0%,var(--violet) 100%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:64px}
+.hero h1{font-weight:900;font-size:clamp(38px,5.4vw,62px);line-height:1.25;margin:0 0 20px}
+.hl{background:linear-gradient(transparent 62%,rgba(255,212,59,.85) 62%);padding:0 .08em}
+.hero .lead{color:#e4e6ff;font-size:17px;margin:0 0 26px;max-width:29em}
+.checks{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:8px}
+.checks li{display:flex;align-items:center;gap:10px;font-weight:700}
+.checks li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--yellow) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%231b1f33' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+
+.reel{position:relative;width:min(300px,100%);margin:0 auto;aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:#111536;border:8px solid #111536;box-shadow:0 30px 70px rgba(20,10,80,.45)}
+.reel video{width:100%;height:100%;object-fit:cover;display:block;border-radius:20px}
+
+section{padding:96px 0}
+.title{font-weight:900;font-size:clamp(27px,3.4vw,38px);line-height:1.4;margin:0 0 14px}
+.sublead{color:var(--sub);font-size:17px;margin:0 0 44px;max-width:34em}
+
+/* 出品3ステップ */
+.sell .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;list-style:none;margin:0;padding:0}
+.sell .steps li{background:var(--bg);border-radius:22px;padding:28px 26px}
+.sell .n{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900;font-size:22px;margin-bottom:14px}
+.sell li:nth-child(1) .n{background:var(--blue)}
+.sell li:nth-child(2) .n{background:var(--green)}
+.sell li:nth-child(3) .n{background:var(--orange)}
+.sell h3{margin:0 0 6px;font-size:19px}
+.sell p{margin:0;color:var(--sub);font-size:15px}
+.fee{margin-top:28px;display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:10px;background:var(--orange);color:#fff;border-radius:16px;padding:14px 24px;font-weight:700}
+.fee b{font-size:30px;font-weight:900;line-height:1}
+
+/* 安心 */
+.safe{background:var(--bg)}
+.safe .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.safe ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.safe li{background:#fff;border-radius:16px;padding:18px 20px;border:1px solid var(--line)}
+.safe li b{display:block;font-size:17px;margin-bottom:2px}
+.safe li span{color:var(--sub);font-size:15px}
+
+/* 使われ方 */
+.uses .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.use{border-radius:24px;padding:32px;color:#fff}
+.use.book{background:#2f6fd6}
+.use.home{background:#5b3fd1}
+.use .q{font-weight:900;font-size:24px;line-height:1.45;margin:0 0 12px}
+.use p{margin:0;color:rgba(255,255,255,.88);font-size:15px}
+.use .q span{color:var(--yellow)}
+
+/* 動画 */
+.videos{background:#13163a;color:#fff}
+.videos .sublead{color:#c9cbe8}
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.vgrid figure{margin:0}
+.vgrid video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#000;display:block}
+.vgrid figcaption{font-size:14px;color:#c9cbe8;margin-top:8px}
+
+.faq dl{margin:0;max-width:760px}
+.faq dt{font-weight:700;margin-top:22px;font-size:17px}
+.faq dd{margin:4px 0 0;color:var(--sub)}
+
+.last{background:linear-gradient(140deg,var(--blue),var(--violet));color:#fff;text-align:center;padding:84px 0}
+.last img{width:120px;margin:0 auto 16px;background:#fff;border-radius:24px;padding:12px}
+.last h2{font-weight:900;font-size:clamp(26px,3.2vw,36px);margin:0 0 8px;line-height:1.4}
+.last p{color:#e4e6ff;margin:0 0 26px}
+
+footer{background:#fff;border-top:1px solid var(--line);color:var(--sub);font-size:13px;padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:var(--sub);margin-right:16px}
+
+@media (max-width:900px){
+  header nav .links{display:none}
+  .hero .wrap,.safe .wrap{grid-template-columns:1fr;gap:40px}
+  .hero .wrap{padding-top:44px}
+  .sell .steps,.uses .grid{grid-template-columns:1fr}
+  .vgrid{grid-template-columns:repeat(4,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+  .vgrid figure{scroll-snap-align:start}
+  section{padding:72px 0}
+}
+@media (max-width:480px){
+  .wrap{padding:0 16px}
+  .brand img{width:36px}
+  .use{padding:26px 22px}
+}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <a class="brand" href="/">AXIA</a>
-  <nav><a href="#features">できること</a><a href="#faq">よく聞かれること</a><a class="open keep" href="https://campusmarket-3f579.web.app/" data-cta="cm_header_open">アプリを開く</a></nav>
+  <a class="brand" href="#top"><img src="/campusmarket/mark.png" alt=""><span><b>Campus</b><i>Market</i></span></a>
+  <nav>
+    <div class="links"><a href="#sell">出品のしかた</a><a href="#safe">安心して使える理由</a><a href="#faq">よく聞かれること</a></div>
+    <a class="btn btn-b" href="https://campusmarket-3f579.web.app/" data-cta="cm_header_open">無料で始める</a>
+  </nav>
 </div></header>
 
-<main>
+<main id="top">
 <div class="hero"><div class="wrap">
   <div>
-    <h1>教科書は、<br>同じ大学の先輩から買う。</h1>
-    <p class="lead">CampusMarket は大学生だけが使えるフリマです。授業の名前で教科書を探せて、受け渡しは大学の中。配送も送料もいりません。</p>
-    <a class="btn" href="https://campusmarket-3f579.web.app/" data-cta="cm_hero_open">CampusMarket を開く</a>
-    <p class="free">ブラウザで開けます。ホーム画面に追加しておくとアプリのように使えます。</p>
-  </div>
-  <div class="item" role="img" aria-label="出品の見本。授業名のタグが付いた教科書が、学内受け渡しで出品されている">
-    <div class="cover"><div class="book">経済学<br>入門<br><br>第3版</div></div>
-    <div class="body">
-      <span class="tag">ミクロ経済学Ⅰ</span><span class="tag">書き込み少なめ</span>
-      <div class="t">経済学入門 第3版</div>
-      <div class="p">¥1,200</div>
-      <div class="m">学内の受け渡しボックスで受け取り</div>
+    <h1>大学生だけの、<br><span class="hl">学内フリマ。</span></h1>
+    <p class="lead">教科書は同じ授業を取っていた先輩から。家具や家電は、卒業して引っ越す先輩から。CampusMarket は、同じ大学や近くの大学の学生どうしで売り買いできるフリマアプリです。</p>
+    <ul class="checks">
+      <li>登録・出品・閲覧は無料</li>
+      <li>大学のメールで本人確認</li>
+      <li>受け渡しはキャンパスで。代金は運営があずかる</li>
+    </ul>
+    <div class="actions">
+      <a class="btn btn-y" href="https://campusmarket-3f579.web.app/" data-cta="cm_hero_open">CampusMarket を開く</a>
+      <a class="btn btn-w" href="#sell">出品のしかた</a>
     </div>
+  </div>
+  <div class="reel">
+    <video class="ad" autoplay muted loop playsinline preload="metadata" poster="/campusmarket/ad.jpg" aria-label="CampusMarket の紹介動画（15秒・音声なし）"><source src="/campusmarket/ad.mp4" type="video/mp4"></video>
   </div>
 </div></div>
 
-<section id="features"><div class="wrap prose">
-  <h2>できること</h2>
-  <p><b>授業名で探せる。</b>教科書のタイトルが分からなくても、受ける授業の名前から、その授業で使う本を探せます。</p>
-  <p><b>受け渡しは学内で。</b>大学の中の受け渡しボックスでやり取りします。郵送の手間もお金もかかりません。</p>
-  <p><b>先輩ノートの掲示板。</b>授業のノートや、履修・テストの情報を先輩が残しておける掲示板があります。</p>
-  <p><b>「後輩優先」の目印。</b>出品に目印を付けておくと、その授業をこれから受ける後輩に届きやすくなります。</p>
+<section id="sell" class="sell"><div class="wrap">
+  <h2 class="title">出品は3ステップ。<br>いらない物が、お金に。</h2>
+  <p class="sublead">使い終わった教科書も、持っていけない家具も。スマホで写真を撮れば、その場で出せます。</p>
+  <ol class="steps">
+    <li><div class="n">1</div><h3>写真を撮る</h3><p>商品の写真と、ひとこと説明。教科書なら授業名を入れておくと、その授業を取る人に見つけてもらえます。</p></li>
+    <li><div class="n">2</div><h3>値段を決める</h3><p>自分で好きな値段をつけられます。出品するだけならお金はかかりません。</p></li>
+    <li><div class="n">3</div><h3>売れたら受け渡し</h3><p>キャンパスで手渡しして、お互いのコードを確認したら完了。郵送でも送れます。</p></li>
+  </ol>
+  <div class="fee">手数料は <b>売れたときだけ 7%</b></div>
 </div></section>
 
-<section id="faq" class="alt"><div class="wrap">
-  <h2>よく聞かれること</h2>
-  <dl class="faq">
-    <dt>誰でも使える？</dt>
-    <dd>大学生専用です。学生以外の人は登録できません。</dd>
-    <dt>教科書以外も出せる？</dt>
-    <dd>部活やサークルの道具、イベントのチケットなど、大学生活で使うものなら出品できます。</dd>
+<section id="safe" class="safe"><div class="wrap">
+  <div>
+    <h2 class="title">学生だけだから、<br>安心して使える。</h2>
+    <p class="sublead">知らない人とのやり取りが不安で、フリマアプリを使っていない人にも使ってほしくて、こういう形にしています。</p>
+  </div>
+  <ul>
+    <li><b>大学メールで本人確認</b><span>学生証や合格通知書を運営が確認します。合格通知書があれば、入学前から登録できます。</span></li>
+    <li><b>支払いはアプリの中で</b><span>代金は運営があずかるので、相手と直接お金のやり取りをしなくて済みます。</span></li>
+    <li><b>相手は同じ大学・近くの大学の学生</b><span>基本は同じ大学の学生に表示。家具や家電は近くの大学の学生にも表示されます。</span></li>
+  </ul>
+</div></section>
+
+<section class="uses"><div class="wrap">
+  <h2 class="title">こんなときに。</h2>
+  <p class="sublead">春は大学の中でいちばん物が動く季節です。</p>
+  <div class="grid">
+    <div class="use book"><p class="q">その教科書、<br><span>来年も使う？</span></p><p>授業名でも探せるので、次にその授業を取る後輩に見つけてもらえます。新品で買うより安く手に入って、売る側はお金に変わります。</p></div>
+    <div class="use home"><p class="q">卒業・引っ越し。<br><span>その冷蔵庫、どうする？</span></p><p>粗大ゴミに出すとお金がかかることも。4月から一人暮らしを始める新入生に、学生価格で譲れます。</p></div>
+  </div>
+</div></section>
+
+<section class="videos"><div class="wrap">
+  <h2 class="title">動画で見る</h2>
+  <p class="sublead">SNSで流している広告です。音が出るので、タップして再生してください。</p>
+  <div class="vgrid">
+    <figure><video controls playsinline preload="none" poster="/campusmarket/ad-spring.jpg"><source src="/campusmarket/ad-spring.mp4" type="video/mp4"></video><figcaption>春は物が動く季節</figcaption></figure>
+    <figure><video controls playsinline preload="none" poster="/campusmarket/ad-moving.jpg"><source src="/campusmarket/ad-moving.mp4" type="video/mp4"></video><figcaption>卒業・引っ越しの家具や家電を</figcaption></figure>
+    <figure><video controls playsinline preload="none" poster="/campusmarket/ad-textbook.jpg"><source src="/campusmarket/ad-textbook.mp4" type="video/mp4"></video><figcaption>教科書を次に履修する後輩へ</figcaption></figure>
+    <figure><video controls playsinline preload="none" poster="/campusmarket/ad-newlife.jpg"><source src="/campusmarket/ad-newlife.mp4" type="video/mp4"></video><figcaption>一人暮らしの準備を学生価格で</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="faq" class="faq"><div class="wrap">
+  <h2 class="title">よく聞かれること</h2>
+  <dl>
+    <dt>お金はかかる？</dt><dd>登録・出品・閲覧は無料です。売れたときだけ、売上の7%が手数料になります。</dd>
+    <dt>誰でも使える？</dt><dd>大学生専用です。大学のメールや学生証で本人確認をしています。合格通知書があれば入学前の新入生も登録できます。</dd>
+    <dt>受け渡しはどうする？</dt><dd>キャンパスで手渡しして、お互いのコードを確認すれば完了です。郵送でのやり取りもできます。</dd>
+    <dt>教科書以外も出せる？</dt><dd>家具・家電、部活やサークルの道具など、大学生活で使うものなら出品できます。</dd>
   </dl>
 </div></section>
 
-<section class="cta"><div class="wrap">
-  <h2>使わなくなった教科書、まだ家にありませんか</h2>
-  <a class="btn" href="https://campusmarket-3f579.web.app/" data-cta="cm_bottom_open">CampusMarket を開く</a>
-</div></section>
+<div class="last"><div class="wrap">
+  <img src="/campusmarket/mark.png" alt="CampusMarket のロゴ">
+  <h2>使わなくなった物、<br>まだ家にありませんか。</h2>
+  <p>ブラウザでそのまま開けます。ホーム画面に追加すればアプリのように使えます。</p>
+  <a class="btn btn-y" href="https://campusmarket-3f579.web.app/" data-cta="cm_bottom_open">無料で始める</a>
+</div></div>
 </main>
 
 <footer><div class="wrap">
-  <a href="/">AXIA トップ</a><a href="/campus-task-ai/">Campus Task AI</a><a href="/privacy/">プライバシーポリシー</a><a href="/terms/">利用規約</a>
-  <p>© 2026 AXIA</p>
+  <div><a href="/">AXIA トップ</a><a href="/campus-task-ai/">Campus Task AI</a><a href="/privacy/">プライバシーポリシー</a><a href="/terms/">利用規約</a></div>
+  <span>© 2026 AXIA</span>
 </div></footer>
+<script>
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('video.ad').forEach(function(v){ v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+}
+</script>
 </body>
 </html>
