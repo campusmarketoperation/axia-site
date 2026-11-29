@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GERXXRBW3Q"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GERXXRBW3Q');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AXIA Sign｜警備会社向け電子伝票。現場でサインしてPDFを元請けへ自動送信</title>
+<link rel="canonical" href="https://www.officialaxia.com/axia-sign/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AXIA Sign｜警備の現場伝票を、スマホ1台で">
+<meta property="og:description" content="現場でお客様に指でサインしてもらい、署名済みPDFを元請けへ自動送信。紙の回収やFAXがいらなくなります。">
+<meta property="og:url" content="https://www.officialaxia.com/axia-sign/">
+<meta property="og:image" content="https://www.officialaxia.com/axia-sign/reel.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "AXIA Sign", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://www.officialaxia.com/axia-sign/", "description": "警備会社向けの電子伝票。現場でお客様に指でサインしてもらい、署名済みPDFを元請けへ自動送信します。", "offers": {"@type": "Offer", "price": "10000", "priceCurrency": "JPY", "description": "月額10,000円〜（税抜）、初期費用あり。無料デモあり。"}, "publisher": {"@type": "Organization", "name": "AXIA", "url": "https://www.officialaxia.com/"}}</script>
+<meta name="description" content="警備業向けの電子伝票。現場でお客様に指でサインしてもらい、署名済みPDFを元請けへ自動送信。紙の回収・FAX・月末の手入力をなくします。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Saira+Stencil+One&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#17264A;      /* 制服の紺 */
+  --navy-2:#24365F;
+  --paper:#EEF1F3;     /* 複写伝票の用紙 */
+  --sheet:#FFFFFF;
+  --rule:#B9C3CF;      /* 伝票の罫線 */
+  --ink:#1C1F24;
+  --sub:#56606C;
+  --hivis:#D9F23A;     /* 反射ベストの蛍光色 */
+  --shu:#C42B1F;       /* 朱肉 */
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"BIZ UDPGothic","Hiragino Sans","Noto Sans JP",sans-serif;font-size:16px;line-height:1.85;-webkit-text-size-adjust:100%}
+a{color:inherit}
+img,svg{display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--hivis);outline-offset:2px}
+
+/* 反射テープ（ベストの帯） */
+.tape{height:14px;background:var(--hivis);position:relative}
+.tape::after{content:"";position:absolute;left:0;right:0;top:5px;height:4px;background:repeating-linear-gradient(90deg,#c9ced4 0 22px,#e9ecef 22px 26px)}
+
+/* ヘッダー */
+header{background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font-weight:700;font-size:20px;letter-spacing:.04em;text-decoration:none;color:#fff;white-space:nowrap}
+.brand b{color:var(--hivis);font-weight:700}
+header nav{display:flex;align-items:center;gap:22px}
+header nav .links a{color:#c9d2e3;text-decoration:none;font-size:14px;margin-left:20px}
+header nav .links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;font-family:inherit;font-weight:700;font-size:15px;text-decoration:none;border-radius:3px;padding:12px 22px;cursor:pointer;border:2px solid transparent;line-height:1.3}
+.btn-hivis{background:var(--hivis);color:var(--navy);border-color:var(--hivis)}
+.btn-hivis:hover{background:#e7ff55}
+.btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-line:hover{border-color:#fff}
+.btn-navy{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn-navy:hover{background:var(--navy-2)}
+.btn-ghost{background:transparent;color:var(--navy);border-color:var(--navy)}
+header .btn{padding:8px 16px;font-size:14px}
+
+/* ヒーロー */
+.hero{background:var(--navy);color:#fff;padding:56px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:end}
+.hero-copy{padding-bottom:72px}
+.hero .kind{display:inline-block;border:1px solid rgba(255,255,255,.4);color:#dfe5f0;font-size:13px;padding:4px 10px;border-radius:2px;margin:0 0 20px}
+.hero h1{font-size:clamp(32px,4.6vw,52px);line-height:1.32;margin:0 0 20px;letter-spacing:.01em}
+.hero .lead{color:#d3dbe8;font-size:17px;margin:0 0 32px;max-width:30em}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero .fact{margin:28px 0 0;color:#aeb9cc;font-size:14px}
+
+/* 伝票（ヒーロー右） */
+.slip{background:var(--sheet);color:var(--ink);border-radius:4px 4px 0 0;padding:26px 26px 22px;box-shadow:0 -6px 0 rgba(255,255,255,.08);position:relative;transform:rotate(-1.2deg);transform-origin:bottom center;margin-bottom:-6px}
+.slip-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:12px}
+.slip-head strong{font-size:20px;letter-spacing:.3em}
+.slip-head span{font-size:12px;color:var(--sub)}
+.slip table{width:100%;border-collapse:collapse;font-size:14px}
+.slip th,.slip td{border:1px solid var(--rule);padding:7px 10px;text-align:left;vertical-align:middle}
+.slip th{width:30%;background:#F5F7F9;font-weight:700;color:#3b4551;white-space:nowrap}
+.slip .t{font-family:"Saira Stencil One",sans-serif;font-size:17px;letter-spacing:.04em}
+.sign{border:1px solid var(--rule);margin-top:12px;height:118px;position:relative}
+.sign .lbl{position:absolute;left:10px;top:6px;font-size:12px;color:var(--sub)}
+.sign svg{position:absolute;left:8%;top:22px;width:62%;height:86px}
+.sign path{fill:none;stroke:#1d2b55;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.stamp{position:absolute;right:16px;bottom:12px;width:82px;height:82px;border:3px solid var(--shu);border-radius:50%;color:var(--shu);display:grid;place-items:center;text-align:center;font-weight:700;line-height:1.15;transform:rotate(-12deg)}
+.stamp b{font-size:22px;letter-spacing:.1em;display:block}
+.stamp small{font-size:10px}
+.sent{margin-top:12px;display:flex;justify-content:space-between;font-size:13px;color:var(--sub);border-top:1px dashed var(--rule);padding-top:10px}
+.sent b{color:#1f6b3a}
+
+/* 署名が書かれていく一度だけの動き */
+@media (prefers-reduced-motion:no-preference){
+  .sign path{stroke-dasharray:900;stroke-dashoffset:900;animation:write 1.8s .5s cubic-bezier(.5,.1,.3,1) forwards}
+  .stamp{opacity:0;animation:press .28s 2.4s ease-out forwards}
+  .sent b{opacity:0;animation:show .3s 2.8s forwards}
+  @keyframes write{to{stroke-dashoffset:0}}
+  @keyframes press{0%{opacity:0;transform:rotate(-12deg) scale(1.6)}100%{opacity:.92;transform:rotate(-12deg) scale(1)}}
+  @keyframes show{to{opacity:1}}
+}
+
+/* セクション共通 */
+section{padding:88px 0}
+.sec-head{display:grid;grid-template-columns:240px 1fr;gap:40px;margin-bottom:44px;align-items:start}
+.sec-head .tag{border-top:6px solid var(--navy);padding-top:10px;font-weight:700;color:var(--navy);font-size:15px}
+.sec-head h2{font-size:clamp(26px,3vw,36px);line-height:1.4;margin:0}
+.sec-head p{color:var(--sub);margin:10px 0 0;max-width:36em}
+.sheet{background:var(--sheet);border:1px solid var(--rule)}
+
+/* 課題：点検表 */
+.check{list-style:none;margin:0;padding:0}
+.check li{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:22px 24px;border-bottom:1px solid var(--rule)}
+.check li:last-child{border-bottom:0}
+.box{width:26px;height:26px;border:2px solid var(--ink);margin-top:4px;position:relative}
+.box::after{content:"";position:absolute;left:6px;top:0;width:8px;height:15px;border:solid var(--shu);border-width:0 3px 3px 0;transform:rotate(40deg)}
+.check h3{margin:0 0 4px;font-size:18px}
+.check p{margin:0;color:var(--sub);font-size:15px}
+
+/* 使い方：時系列 */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--rule);background:var(--sheet)}
+.step{padding:28px 26px 30px;border-right:1px solid var(--rule);position:relative}
+.step:last-child{border-right:0}
+.step .no{font-family:"Saira Stencil One",sans-serif;font-size:56px;line-height:1;color:var(--navy)}
+.step h3{font-size:19px;margin:14px 0 8px}
+.step p{margin:0;color:var(--sub);font-size:15px}
+.step .time{display:inline-block;margin-top:16px;background:var(--navy);color:#fff;font-size:13px;padding:3px 10px;border-radius:2px}
+.total{display:flex;align-items:baseline;gap:14px;justify-content:flex-end;margin-top:18px}
+.total span{color:var(--sub);font-size:15px}
+.total b{font-family:"Saira Stencil One",sans-serif;font-size:44px;color:var(--navy);line-height:1}
+
+/* 機能：記入欄の一覧 */
+.feat{display:grid;grid-template-columns:1fr 1fr}
+.feat div{padding:22px 26px;border-bottom:1px solid var(--rule);border-right:1px solid var(--rule)}
+.feat div:nth-child(2n){border-right:0}
+.feat div:nth-last-child(-n+2){border-bottom:0}
+.feat h3{margin:0 0 4px;font-size:17px}
+.feat p{margin:0;color:var(--sub);font-size:15px}
+
+/* 料金：見積書 */
+.quote-wrap{overflow-x:auto}
+.quote{width:100%;table-layout:fixed;border-collapse:collapse;background:var(--sheet);font-size:15px}
+.quote th,.quote td{border:1px solid var(--rule);padding:13px 16px;text-align:left;vertical-align:top}
+.quote thead th{background:var(--navy);color:#fff;font-size:17px;border-color:var(--navy)}
+.quote thead th.rec{background:var(--navy-2);box-shadow:inset 0 -6px 0 var(--hivis)}
+.quote tbody th,.quote thead th:first-child{width:22%}
+.quote tbody th{background:#F5F7F9;color:#3b4551;white-space:nowrap}
+.quote .yen{font-family:"Saira Stencil One",sans-serif;font-size:30px;line-height:1.1}
+.quote .yen small{font-family:"BIZ UDPGothic",sans-serif;font-size:13px;color:var(--sub);margin-left:4px}
+.quote td.c{text-align:center;font-size:20px;line-height:1.4}
+.quote .btn{white-space:nowrap;padding:10px 16px}
+.plans-m{display:none}
+.plans-m .pm{background:var(--sheet);border:1px solid var(--rule);margin-bottom:16px}
+.plans-m .pm h3{margin:0;background:var(--navy);color:#fff;padding:10px 16px;font-size:17px}
+.plans-m .pm.rec h3{box-shadow:inset 0 -5px 0 var(--hivis)}
+.plans-m .pm .yen{display:block;padding:14px 16px 4px;font-family:"Saira Stencil One",sans-serif;font-size:30px;line-height:1.2}
+.plans-m .pm .yen small{font-family:"BIZ UDPGothic",sans-serif;font-size:13px;color:var(--sub);margin-left:4px}
+.plans-m dl{margin:0;padding:0 16px 14px;display:grid;grid-template-columns:7.5em 1fr;font-size:14px}
+.plans-m dt{color:var(--sub);padding:6px 0;border-top:1px solid #e3e8ee}
+.plans-m dd{margin:0;padding:6px 0;border-top:1px solid #e3e8ee}
+.plans-m .btn{margin:0 16px 16px;display:flex}
+.yes{color:#1f6b3a;font-weight:700}
+.no-mark{color:#9aa4b0}
+.quote tfoot td{background:#F5F7F9}
+.note{font-size:13px;color:var(--sub);margin:12px 0 0}
+
+/* 申込書 */
+.contact{background:var(--navy);color:#fff}
+.contact .sec-head .tag{border-color:var(--hivis);color:var(--hivis)}
+.contact .sec-head p{color:#c9d2e3}
+.form{background:var(--sheet);color:var(--ink);max-width:760px;border-top:8px solid var(--hivis)}
+.form .row{display:grid;grid-template-columns:200px 1fr;border-bottom:1px solid var(--rule)}
+.form .row:last-of-type{border-bottom:0}
+.form label{background:#F5F7F9;padding:16px 18px;font-weight:700;font-size:15px;border-right:1px solid var(--rule)}
+.form label em{font-style:normal;color:var(--shu);font-size:12px;margin-left:6px}
+.form .f{padding:10px 14px}
+.form input,.form select,.form textarea{width:100%;font:inherit;font-size:16px;border:0;border-bottom:1px dashed var(--rule);background:transparent;padding:8px 2px;color:var(--ink)}
+.form textarea{min-height:96px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-bottom:2px solid var(--navy)}
+.form .send{padding:20px 18px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;align-items:center;gap:16px;justify-content:space-between}
+.form .send p{margin:0;font-size:13px;color:var(--sub)}
+
+footer{background:#0f1a34;color:#9fabc2;font-size:13px;padding:28px 0}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:#c9d2e3}
+
+/* スマホ */
+@media (max-width:900px){
+  header nav .links{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:28px}
+  .hero-copy{padding-bottom:0}
+  .slip{transform:none;margin:0 -8px -6px}
+  .sec-head{grid-template-columns:1fr;gap:14px}
+  .steps{grid-template-columns:1fr}
+  .step{border-right:0;border-bottom:1px solid var(--rule)}
+  .step:last-child{border-bottom:0}
+  .feat{grid-template-columns:1fr}
+  .feat div{border-right:0}
+  .feat div:nth-last-child(2){border-bottom:1px solid var(--rule)}
+  .form .row{grid-template-columns:1fr}
+  .quote-wrap{display:none}
+  .plans-m{display:block}
+  .form label{border-right:0;border-bottom:1px solid var(--rule);padding:10px 14px}
+}
+@media (max-width:480px){
+  .wrap{padding:0 16px}
+  header .wrap{height:58px}
+  header nav{gap:8px}
+  header .btn{padding:7px 10px;font-size:13px}
+  .demo-long{display:none}
+  section{padding:64px 0}
+  .slip{padding:20px 16px 18px}
+  .slip th{width:34%}
+  .stamp{width:68px;height:68px}
+  .stamp b{font-size:18px}
+}
+
+/* 紹介動画 */
+.movie{background:var(--navy);color:#fff;padding:72px 0;margin-bottom:72px}
+.movie .wrap{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center}
+.movie .reel{width:280px;aspect-ratio:9/16;border:8px solid #0d1630;border-radius:26px;overflow:hidden;background:#0d1630;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.movie video{width:100%;height:100%;object-fit:cover;display:block;border-radius:18px}
+.movie h2{font-size:clamp(24px,3vw,34px);line-height:1.45;margin:0 0 12px}
+.movie p{color:#c8d1e0;margin:0 0 22px;max-width:30em}
+@media (max-width:760px){.movie .wrap{grid-template-columns:1fr;gap:28px}.movie .reel{width:min(280px,100%);margin:0 auto}}
+</style>
+</head>
+<body>
+
+<div class="tape" aria-hidden="true"></div>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">AXIA <b>Sign</b></a>
+    <nav aria-label="メニュー">
+      <div class="links"><a href="#pain">現場の困りごと</a><a href="#how">使い方</a><a href="#plans">料金</a></div>
+      <a class="btn btn-line" href="https://axia-sign.vercel.app/">ログイン</a>
+      <a class="btn btn-hivis" href="#contact">無料デモ<span class="demo-long">を申し込む</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="kind">警備会社向け 電子伝票</p>
+      <h1>現場の伝票を、<br>スマホ1台で。</h1>
+      <p class="lead">お客様にはその場で指でサインしてもらうだけ。署名済みのPDFが元請けへ自動で届き、紙の回収もFAXも、月末の手入力もなくなります。</p>
+      <div class="actions">
+        <a class="btn btn-hivis" href="#contact">無料デモを申し込む</a>
+        <a class="btn btn-line" href="#how">使い方を見る</a>
+      </div>
+      <p class="fact">入力からサイン、PDFの送信まで、1件2分ほどで終わります。</p>
+    </div>
+
+    <div class="slip" role="img" aria-label="AXIA Signで作った作業報告書の見本。お客様のサインと受領印が入り、PDF送信済みになっている">
+      <div class="slip-head"><strong>作業報告書</strong><span>No. 0418-07</span></div>
+      <table>
+        <tr><th>現場名</th><td>市民会館 前 道路工事</td></tr>
+        <tr><th>業務</th><td>交通誘導警備（2号）</td></tr>
+        <tr><th>警備員</th><td>山田 一郎　佐藤 健</td></tr>
+        <tr><th>作業時間</th><td><span class="t">08:00 – 17:00</span>（休憩 60分）</td></tr>
+      </table>
+      <div class="sign">
+        <span class="lbl">お客様サイン</span>
+        <svg viewBox="0 0 300 90" aria-hidden="true"><path d="M8 62c10-30 22-46 30-40 9 7-8 40-2 44 7 5 20-36 30-36 9 0 2 30 10 30 9 0 14-22 24-22 8 0 2 18 10 18 10 0 18-30 30-30 10 0-6 34 6 34 12 0 22-26 34-26 11 0 6 18 16 18 12 0 20-14 34-16 12-2 26 2 40 0"/></svg>
+        <div class="stamp" aria-hidden="true"><div><b>受領</b><small>11.28</small></div></div>
+      </div>
+      <div class="sent"><span>元請け 株式会社〇〇建設 宛</span><b>PDF送信済 14:32</b></div>
+    </div>
+  </div>
+</div>
+
+<section id="pain">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">現場の困りごと</div>
+      <div>
+        <h2>月末になると、事務所が紙で埋まっていませんか。</h2>
+        <p>警備会社の事務所で、よく聞く話です。</p>
+      </div>
+    </div>
+    <ul class="check sheet">
+      <li><span class="box" aria-hidden="true"></span><div><h3>紙の伝票が積み上がり、月末の集計に何時間もかかる</h3><p>事務の方が束になった伝票を一枚ずつ確認し、給与ソフトへ手で打ち込む作業が毎月くり返されている。</p></div></li>
+      <li><span class="box" aria-hidden="true"></span><div><h3>サインをもらうためだけに、現場へ行き来している</h3><p>受領のサインを集めるための移動が、隊員や管理者の時間を削っている。</p></div></li>
+      <li><span class="box" aria-hidden="true"></span><div><h3>FAXで送って、さらに手で転記している</h3><p>伝票をFAXで元請けへ送り、同じ内容をもう一度入力する二度手間が残業を生んでいる。</p></div></li>
+      <li><span class="box" aria-hidden="true"></span><div><h3>システムを入れたのに、現場が使わず紙に戻った</h3><p>操作が覚えられない隊員がいて、導入の費用だけがかかってしまった経験がある。</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="how" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">使い方</div>
+      <div>
+        <h2>現場でやるのは、入力とサインと送信。</h2>
+        <p>スマホかタブレットが1台あれば使えます。</p>
+      </div>
+    </div>
+    <ol class="steps" style="list-style:none;margin:0;padding:0">
+      <li class="step"><div class="no">1</div><h3>現場の内容を入れる</h3><p>現場名・隊員・作業時間を入力します。現場名は過去の履歴から候補が出るので、1文字打てば選べます。</p></li>
+      <li class="step"><div class="no">2</div><h3>お客様に指でサインしてもらう</h3><p>画面をお客様に向けて、大きなサイン欄に指で書けるので、専用のペンはいりません。</p></li>
+      <li class="step"><div class="no">3</div><h3>PDFが元請けに届く</h3><p>送信ボタンを押すと、署名入りの伝票PDFができあがり、元請けへメールで自動送信されます。</p></li>
+    </ol>
+    <div class="total"><span>1件あたり</span><b>約2分</b></div>
+  </div>
+</section>
+
+<div class="movie">
+  <div class="wrap">
+    <div class="reel"><video class="ad" autoplay muted loop playsinline controls preload="metadata" poster="reel.jpg" aria-label="AXIA Sign の紹介動画（15秒）"><source src="reel.mp4" type="video/mp4"></video></div>
+    <div>
+      <h2>入力、サイン、送信。<br>15秒で流れを見る。</h2>
+      <p>現場で入力して、お客様に指でサインしてもらい、PDFが元請けへ届くまで。流れを15秒にまとめました。音は動画のボタンで出せます。</p>
+      <a class="btn btn-hivis" href="#contact" data-cta="video_demo">無料デモを申し込む</a>
+    </div>
+  </div>
+</div>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">できること</div>
+      <div>
+        <h2>現場と事務所で使う機能</h2>
+      </div>
+    </div>
+    <div class="feat sheet">
+      <div><h3>指で書けるサイン欄</h3><p>画面いっぱいのサイン欄に、指で大きく書けます。</p></div>
+      <div><h3>署名済みPDFの自動作成</h3><p>サインと同時に正式な伝票PDFを作成。印刷代がかかりません。</p></div>
+      <div><h3>元請けへの自動メール</h3><p>できたPDFは元請けへ自動で送信。FAXで送り直す必要はありません。</p></div>
+      <div><h3>伝票はすべてクラウドに保存</h3><p>紙と違ってなくならず、事務所からいつでも探して確認できます。</p></div>
+      <div><h3>隊員みんなで1台を共有</h3><p>招待コードで複数の隊員が同じアカウントを使えます。現場に置く共用タブレットでも運用できます。</p></div>
+      <div><h3>時間帯ごとの稼働を自動計算</h3><p>普通・深夜・早朝の時間帯ごとに稼働時間を集計し、給与計算の手間を減らします。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="plans" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">料金</div>
+      <div>
+        <h2>会社の規模に合わせて、3つのプラン。</h2>
+        <p>金額はすべて税抜です。どのプランも、まずは無料デモで画面を見てから決められます。</p>
+      </div>
+    </div>
+    <div class="quote-wrap">
+      <table class="quote">
+        <thead>
+          <tr><th scope="col"><span class="sr">項目</span></th><th scope="col">ライト</th><th scope="col" class="rec">スタンダード</th><th scope="col">プレミアム</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">月額</th><td><span class="yen">10,000<small>円</small></span></td><td><span class="yen">30,000<small>円</small></span></td><td><span class="yen">50,000<small>円〜</small></span></td></tr>
+          <tr><th scope="row">初期費用</th><td>100,000円</td><td>300,000円</td><td>500,000円〜</td></tr>
+          <tr><th scope="row">端末</th><td>お手持ちの端末</td><td>タブレット1台つき（専用SIM・ケースつき）</td><td>タブレット2台以上</td></tr>
+          <tr><th scope="row">使える人数</th><td>5名まで</td><td>30名まで</td><td>100名まで</td></tr>
+          <tr><th scope="row">現場・元請けの登録</th><td>各5件まで</td><td>元請けは無制限</td><td>無制限</td></tr>
+          <tr><th scope="row">サイン・PDF・クラウド保存</th><td class="c yes">○</td><td class="c yes">○</td><td class="c yes">○</td></tr>
+          <tr><th scope="row">現場名の候補表示</th><td class="c no-mark">－</td><td class="c yes">○</td><td class="c yes">○</td></tr>
+          <tr><th scope="row">給与ソフト用のCSV出力</th><td class="c no-mark">－</td><td class="c no-mark">－</td><td class="c yes">○</td></tr>
+          <tr><th scope="row">サポート</th><td>メール</td><td>導入時のサポートつき</td><td>専用LINEでのサポート、初期データの登録代行</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td></td><td><a class="btn btn-ghost" href="#contact">デモを申し込む</a></td><td><a class="btn btn-navy" href="#contact">デモを申し込む</a></td><td><a class="btn btn-ghost" href="#contact">デモを申し込む</a></td></tr>
+        </tfoot>
+      </table>
+    </div>
+    <div class="plans-m">
+      <div class="pm"><h3>ライト</h3><span class="yen">10,000<small>円／月</small></span><dl><dt>初期費用</dt><dd>100,000円</dd><dt>端末</dt><dd>お手持ちの端末</dd><dt>使える人数</dt><dd>5名まで</dd><dt>現場・元請け</dt><dd>各5件まで</dd><dt>サポート</dt><dd>メール</dd></dl><a class="btn btn-ghost" href="#contact">デモを申し込む</a></div>
+      <div class="pm rec"><h3>スタンダード</h3><span class="yen">30,000<small>円／月</small></span><dl><dt>初期費用</dt><dd>300,000円</dd><dt>端末</dt><dd>タブレット1台つき（専用SIM・ケースつき）</dd><dt>使える人数</dt><dd>30名まで</dd><dt>現場・元請け</dt><dd>元請けは無制限</dd><dt>追加の機能</dt><dd>現場名の候補表示</dd><dt>サポート</dt><dd>導入時のサポートつき</dd></dl><a class="btn btn-navy" href="#contact">デモを申し込む</a></div>
+      <div class="pm"><h3>プレミアム</h3><span class="yen">50,000<small>円〜／月</small></span><dl><dt>初期費用</dt><dd>500,000円〜</dd><dt>端末</dt><dd>タブレット2台以上</dd><dt>使える人数</dt><dd>100名まで</dd><dt>現場・元請け</dt><dd>無制限</dd><dt>追加の機能</dt><dd>現場名の候補表示、給与ソフト用のCSV出力</dd><dt>サポート</dt><dd>専用LINEでのサポート、初期データの登録代行</dd></dl><a class="btn btn-ghost" href="#contact">デモを申し込む</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">無料デモの申し込み</div>
+      <div>
+        <h2>実際の画面を動かしながらお見せします。</h2>
+        <p>合わないと思えば、それで終わりにしてかまいません。こちらから営業の電話はしません。</p>
+      </div>
+    </div>
+    <form class="form" action="https://formspree.io/f/mlgyklaq" method="POST">
+      <div class="row"><label for="f-co">会社名<em>必須</em></label><div class="f"><input id="f-co" type="text" name="会社名" placeholder="〇〇警備株式会社" required autocomplete="organization"></div></div>
+      <div class="row"><label for="f-name">お名前<em>必須</em></label><div class="f"><input id="f-name" type="text" name="お名前" placeholder="田中 太郎" required autocomplete="name"></div></div>
+      <div class="row"><label for="f-mail">メールアドレス<em>必須</em></label><div class="f"><input id="f-mail" type="email" name="email" placeholder="tanaka@example.com" required autocomplete="email"></div></div>
+      <div class="row"><label for="f-size">隊員の人数</label><div class="f"><select id="f-size" name="従業員規模"><option value="">選んでください</option><option>10名以下</option><option>11〜30名</option><option>31〜100名</option><option>101名以上</option></select></div></div>
+      <div class="row"><label for="f-msg">ご質問・ご要望</label><div class="f"><textarea id="f-msg" name="ご質問・ご要望" placeholder="今の伝票の運用や、気になることがあればご記入ください"></textarea></div></div>
+      <div class="send"><p>送信いただいたメールアドレスへ、日程の候補をお送りします。</p><button type="submit" class="btn btn-navy">無料デモを申し込む</button></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>AXIA Sign　© 2026 AXIA</span>
+    <a href="legal.html">利用規約・プライバシーポリシー</a>
+  </div>
+</footer>
+<style>.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}</style>
+<script>
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('video.ad').forEach(function(v){ v.removeAttribute('autoplay'); v.pause(); });
+}
+</script>
+</body>
+</html>
