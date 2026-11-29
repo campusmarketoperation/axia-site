@@ -11,149 +11,270 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Campus Task AI｜課題のスクショを送るだけのLINE課題管理｜AXIA</title>
-<meta name="description" content="Campus Task AI は、課題のスクショをLINEに送るだけで締切を登録し、前日・当日にリマインドしてくれる大学生向けの課題管理ボットです。同じ授業の人と課題を共有できます。無料。">
+<title>Campus Task AI｜課題の締切、スクショ1枚で。LINEの課題管理｜AXIA</title>
+<meta name="description" content="Campus Task AI は、課題のスクショをLINEに送るだけで締切を登録し、3日前・前日・当日にお知らせする大学生向けの課題管理ボットです。同じ授業の人と課題が共有されます。無料・アプリ不要。">
 <link rel="canonical" href="https://www.officialaxia.com/campus-task-ai/">
-<link rel="icon" type="image/x-icon" href="/favicon.ico">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/campus-task-ai/icon.png">
+<link rel="apple-touch-icon" href="/campus-task-ai/icon.png">
+<meta property="og:title" content="Campus Task AI｜課題の締切、スクショ1枚で。">
+<meta property="og:description" content="課題のスクショをLINEに送るだけ。締切が近づいたらLINEでお知らせ。無料・アプリ不要。">
+<meta property="og:image" content="https://www.officialaxia.com/campus-task-ai/ad.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1f2328;--sub:#5f6670;--line:#dde1e5;--gray:#f4f5f6;--line-green:#06C755;--chat:#8cabd8}
+:root{
+  --navy:#1e3a5c;
+  --navy-d:#162c46;
+  --teal:#2a8c7e;
+  --mint:#9fd8cb;
+  --paper:#f3f5f2;
+  --orange:#d9772b;
+  --green:#06C755;
+  --ink:#1c2733;
+  --sub:#5b6773;
+  --line:#dde3e6;
+}
 *{box-sizing:border-box}
-body{margin:0;font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.8;-webkit-text-size-adjust:100%}
-a{color:var(--ink)}
-:focus-visible{outline:3px solid var(--line-green);outline-offset:2px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header{background:#fff;border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-header a{color:var(--ink);text-decoration:none}
-.brand{font-weight:700;letter-spacing:.08em}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:#fff;line-height:1.85;-webkit-text-size-adjust:100%}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:18px;color:var(--navy)}
+.brand img{width:34px;height:34px}
 header nav{display:flex;align-items:center}
-header nav a{font-size:14px;margin-left:20px;color:var(--sub)}
-header nav a.add{color:#fff;background:var(--line-green);font-weight:700;border-radius:4px;padding:6px 14px;white-space:nowrap}
-.hero{background:var(--gray);padding:56px 0 64px;border-bottom:1px solid var(--line)}
-.hero .wrap{display:grid;grid-template-columns:1fr 330px;gap:48px;align-items:center}
-.kind{color:var(--sub);font-size:14px;margin:0 0 10px}
-h1{font-size:clamp(28px,4.4vw,42px);line-height:1.35;margin:0 0 16px}
-.lead{font-size:17px;color:var(--sub);margin:0 0 28px;max-width:32em}
-.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:700;padding:13px 24px;border-radius:4px;text-decoration:none;margin:0 10px 10px 0;border:1px solid var(--ink)}
-.btn.line{background:var(--line-green);border-color:var(--line-green);font-size:17px;padding:15px 28px}
-.btn.ghost{background:#fff;color:var(--ink)}
-.free{font-size:14px;color:var(--sub);margin:6px 0 0}
-/* LINEのトーク画面の見本 */
-.talk{background:var(--chat);border-radius:18px;padding:16px 14px;display:flex;flex-direction:column;gap:10px;box-shadow:0 12px 30px rgba(20,30,40,.1)}
+header nav .links a{font-size:14px;color:var(--sub);text-decoration:none;margin-right:22px}
+header nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;text-decoration:none;border-radius:10px;padding:14px 26px;white-space:nowrap;line-height:1.3;font-size:16px;border:2px solid transparent}
+.btn-line{background:var(--green);color:#fff}
+.btn-line:hover{background:#05b04b}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+header .btn{padding:8px 16px;font-size:14px;border-radius:8px}
+
+.hero{background:var(--navy);color:#fff;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;width:760px;height:760px;border-radius:50%;border:2px solid rgba(255,255,255,.08);left:-300px;top:-380px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:64px}
+.tag{display:inline-block;background:rgba(159,216,203,.16);color:var(--mint);font-weight:700;font-size:14px;border-radius:6px;padding:4px 12px;margin:0 0 18px}
+.hero h1{font-weight:900;font-size:clamp(38px,5.4vw,62px);line-height:1.25;margin:0 0 20px;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--mint)}
+.hero .lead{color:#cfdbe8;font-size:17px;margin:0 0 26px;max-width:29em}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px;padding:0;list-style:none}
+.pills li{border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 16px;font-weight:700;font-size:14px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* 広告動画 */
+.reel{position:relative;width:min(300px,100%);margin:0 auto;aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:#0d1c2d;border:8px solid #0d1c2d;box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.reel video{width:100%;height:100%;object-fit:cover;display:block;border-radius:20px}
+.reel .cap{position:absolute;left:10px;bottom:10px;font-size:11px;color:#fff;background:rgba(0,0,0,.45);border-radius:6px;padding:2px 8px}
+
+section{padding:96px 0}
+.title{font-weight:900;font-size:clamp(27px,3.4vw,38px);line-height:1.4;margin:0 0 14px}
+.sublead{color:var(--sub);font-size:17px;margin:0 0 44px;max-width:34em}
+
+/* こんなこと */
+.pain{background:var(--paper)}
+.pain .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.scatter{position:relative;height:300px;background:#fff;border-radius:24px;border:1px solid var(--line)}
+.scatter span{position:absolute;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 16px;font-weight:700;font-size:15px;box-shadow:0 4px 12px rgba(30,58,92,.06)}
+.scatter .miss{background:var(--orange);color:#fff;border:0;font-size:26px;font-weight:900;padding:10px 26px;transform:rotate(-6deg);left:22%;top:40%;box-shadow:0 10px 24px rgba(217,119,43,.35)}
+.pain p{color:var(--sub);font-size:16px;margin:0 0 14px}
+
+/* 使い方 */
+.how .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{position:relative;padding:0 0 30px 64px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:12px;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px}
+.steps h3{margin:6px 0 4px;font-size:19px}
+.steps p{margin:0;color:var(--sub);font-size:15px}
+.talk{background:#8cabd8;border-radius:22px;padding:18px 14px;display:flex;flex-direction:column;gap:10px;position:sticky;top:90px}
+.talk .hd{color:#fff;font-weight:700;font-size:13px;text-align:center;margin-bottom:4px}
 .msg{max-width:84%;padding:9px 12px;border-radius:14px;font-size:14px;line-height:1.6;white-space:pre-line}
 .me{align-self:flex-end;background:#85e249;border-top-right-radius:4px}
 .bot{align-self:flex-start;background:#fff;border-top-left-radius:4px}
-.shot{align-self:flex-end;width:62%;height:92px;border-radius:10px;background:#fff;border:3px solid #fff;display:grid;grid-template-rows:repeat(4,1fr);gap:4px;padding:6px}
+.shot{align-self:flex-end;width:60%;height:88px;border-radius:10px;background:#fff;border:3px solid #fff;display:grid;grid-template-rows:repeat(4,1fr);gap:4px;padding:6px}
 .shot i{background:#e6e9ee;border-radius:3px}
 .shot i:nth-child(2){width:70%}.shot i:nth-child(4){width:55%}
-section{padding:64px 0}
-h2{font-size:26px;margin:0 0 8px}
-.h2sub{color:var(--sub);margin:0 0 32px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:4px;padding:22px}
-.card h3{font-size:17px;margin:0 0 6px}
-.card p{margin:0;color:var(--sub);font-size:15px}
-.num{display:inline-block;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;text-align:center;line-height:30px;font-weight:700;font-size:14px;margin-bottom:10px}
-.alt{background:var(--gray);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-table{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
-th,td{border:1px solid var(--line);padding:11px 14px;text-align:left;vertical-align:top}
-th{background:var(--gray);width:34%;font-weight:600;white-space:nowrap}
-dl.faq dt{font-weight:700;margin-top:18px}
-dl.faq dd{margin:4px 0 0;color:var(--sub)}
-.cta{background:var(--gray);text-align:center;border-top:1px solid var(--line)}
-footer{background:#fff;border-top:1px solid var(--line);color:var(--sub);font-size:13px;padding:28px 0}
-footer a{color:var(--sub);margin-right:18px}
-@media (max-width:760px){
-  .hero .wrap{grid-template-columns:1fr;gap:28px}
-  .grid{grid-template-columns:1fr}
-  header nav a:not(.keep){display:none}
-  header nav a{margin-left:12px}
-  th{white-space:normal}
-  section{padding:48px 0}
-}
+.qr{display:flex;gap:8px}
+.qr span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px}
 
-.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.steps li{display:grid;grid-template-columns:3em 1fr;gap:8px;padding:18px 0;border-bottom:1px solid var(--line)}
-.steps li b{font-size:20px}
-.steps h3{margin:0 0 2px;font-size:17px}
-.steps p{margin:0;color:var(--sub);font-size:15px}
-.prose{max-width:38em}
-.prose p{margin:0 0 14px}
-.by{font-size:14px;color:var(--sub);border-left:3px solid var(--line);padding-left:12px;margin:24px 0 0}
+/* 共有 */
+.share{background:var(--navy);color:#fff}
+.share .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.share .sublead{color:#cfdbe8}
+.flow{display:flex;flex-direction:column;gap:14px}
+.flow .b{border-radius:14px;padding:16px 18px;font-weight:700}
+.flow .b small{display:block;font-weight:500;font-size:13px;opacity:.8}
+.flow .b1{background:#fff;color:var(--ink)}
+.flow .b2{background:var(--teal)}
+.flow .arrow{width:2px;height:22px;background:var(--mint);margin-left:30px}
+
+/* コマンド */
+.cmds table{width:100%;border-collapse:collapse;font-size:15px}
+.cmds th,.cmds td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.cmds th{width:32%;white-space:nowrap}
+.cmds th code{font-family:inherit;background:#e9f5f2;color:#1d6c61;border-radius:6px;padding:3px 10px;font-weight:700}
+.cmds td{color:var(--sub)}
+
+.faq{background:var(--paper)}
+.faq dl{margin:0;max-width:760px}
+.faq dt{font-weight:700;margin-top:22px;font-size:17px}
+.faq dd{margin:4px 0 0;color:var(--sub)}
+.by{margin:36px 0 0;color:var(--sub);font-size:14px}
+
+.last{background:var(--navy-d);color:#fff;padding:80px 0}
+.last .wrap{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.last h2{font-weight:900;font-size:clamp(26px,3.2vw,36px);margin:0 0 10px;line-height:1.4}
+.last p{color:#cfdbe8;margin:0 0 24px}
+.qrbox{background:#fff;border-radius:18px;padding:14px;text-align:center;color:var(--ink);font-size:13px;font-weight:700}
+.qrbox img{width:150px;height:150px;margin:0 auto 4px}
+
+footer{background:#fff;border-top:1px solid var(--line);color:var(--sub);font-size:13px;padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:var(--sub);margin-right:16px}
+
+@media (max-width:900px){
+  header nav .links{display:none}
+  .hero .wrap,.pain .wrap,.how .wrap,.share .wrap{grid-template-columns:1fr;gap:40px}
+  .hero .wrap{padding-top:44px}
+  .talk{position:static}
+  .last .wrap{grid-template-columns:1fr}
+  .qrbox{display:none}
+  section{padding:72px 0}
+}
+@media (max-width:480px){
+  .wrap{padding:0 16px}
+  .scatter{height:260px}
+  .scatter span{font-size:13px;padding:6px 12px}
+  .scatter .miss{font-size:22px}
+  .cmds th{white-space:normal}
+}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <a class="brand" href="/">AXIA</a>
-  <nav><a href="#how">使い方</a><a href="#share">課題の共有</a><a href="#faq">よく聞かれること</a><a class="add keep" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_header_add">友だち追加</a></nav>
+  <a class="brand" href="#top"><img src="/campus-task-ai/icon.png" alt="">Campus Task AI</a>
+  <nav>
+    <div class="links"><a href="#how">使い方</a><a href="#share">課題の共有</a><a href="#faq">よく聞かれること</a></div>
+    <a class="btn btn-line" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_header_add">友だち追加</a>
+  </nav>
 </div></header>
 
-<main>
+<main id="top">
 <div class="hero"><div class="wrap">
   <div>
-    <h1>課題のスクショを、<br>LINEに送っておくだけ。</h1>
-    <p class="lead">Campus Task AI は、課題の締切を忘れないためのLINEボットです。課題のページをスクショして送ると、授業名と締切を読み取って覚えておき、締切が近づいたらLINEで教えてくれます。</p>
-    <a class="btn line" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_hero_add">LINEで友だち追加</a>
-    <p class="free">無料。アプリを入れる必要はありません。</p>
+    <p class="tag">大学生あるある</p>
+    <h1>課題の締切、<br><em>スクショ1枚で。</em></h1>
+    <p class="lead">課題のページをスクショしてLINEに送るだけ。授業名と締切を読み取って覚えておき、締切が近づいたらLINEで教えてくれます。</p>
+    <ul class="pills"><li>無料</li><li>アプリ不要</li><li>ID・パスワード不要</li></ul>
+    <div class="actions">
+      <a class="btn btn-line" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_hero_add">LINEで友だち追加</a>
+      <a class="btn btn-ghost" href="#how">使い方を見る</a>
+    </div>
   </div>
-  <div class="talk" role="img" aria-label="LINEのトーク画面の見本。課題のスクショを送ると、授業名と締切を読み取って登録し、前日にリマインドが届く">
-    <div class="shot" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    <div class="msg bot">以下の課題を登録しますか？
-📚 情報社会論
-📝 第6回 小レポート
-📅 11/30 23:59</div>
-    <div class="msg me">はい</div>
-    <div class="msg bot">⏰ 明日締切の課題（1件）
-📚 情報社会論
-📝 第6回 小レポート
-提出したら「提出済み」と送ってください。</div>
+  <div class="reel">
+    <video class="ad" autoplay muted loop playsinline preload="metadata" poster="/campus-task-ai/ad.jpg" aria-label="Campus Task AI の紹介動画（20秒・音声なし）"><source src="/campus-task-ai/ad.mp4" type="video/mp4"></video>
+    <span class="cap">20秒の紹介動画</span>
   </div>
 </div></div>
 
-<section id="how"><div class="wrap">
-  <h2>使い方</h2>
-  <ol class="steps">
-    <li><b>1</b><div><h3>友だち追加して、大学と学部を送る</h3><p>時間割や履修登録の画面のスクショを送ると、取っている授業もまとめて登録できます。</p></div></li>
-    <li><b>2</b><div><h3>課題が出たらスクショを送る</h3><p>読み取った内容が合っているか確認してから登録します。違っていたら「10/15 13:00」のように日付を送れば直せます。</p></div></li>
-    <li><b>3</b><div><h3>締切が近づくと届く</h3><p>3日前、前日、当日の朝と夜。出し終わったら「提出済み」と送ると、その課題のお知らせは止まります。</p></div></li>
-  </ol>
+<section class="pain"><div class="wrap">
+  <div class="scatter" aria-hidden="true">
+    <span style="left:6%;top:12%">大学のサイト</span>
+    <span style="right:8%;top:8%">大学のアプリ</span>
+    <span style="left:10%;bottom:14%">メール</span>
+    <span style="right:6%;bottom:22%">授業中の口頭</span>
+    <span class="miss">見落とす…</span>
+  </div>
+  <div>
+    <h2 class="title">課題の連絡、<br>出てくる場所がバラバラ。</h2>
+    <p>大学のサイト、アプリ、メール、授業中に先生が言っただけのもの。全部を毎日チェックするのは、正直むずかしいです。</p>
+    <p>なので、見つけたその場でスクショしてLINEに送っておく。あとは締切が近づいたら向こうから知らせてくれる、という形にしました。</p>
+  </div>
 </div></section>
 
-<section id="share" class="alt"><div class="wrap">
-  <h2>同じ授業の人と共有される</h2>
-  <p class="h2sub">誰かが課題を登録すると、同じ授業を取っている人にも届きます。休んだ回の課題に気づけるのは、これが一番大きいと思っています。</p>
+<section id="how" class="how"><div class="wrap">
+  <div>
+    <h2 class="title">使い方</h2>
+    <p class="sublead">最初に大学と授業を登録したら、あとはスクショを送るだけです。</p>
+    <ol class="steps">
+      <li><h3>友だち追加して、大学と学部を送る</h3><p>時間割や履修登録の画面のスクショを送ると、取っている授業もまとめて登録できます。</p></li>
+      <li><h3>課題が出たらスクショを送る</h3><p>読み取った内容が合っているか確認してから登録します。違っていたら「10/15 13:00」のように送れば直せます。</p></li>
+      <li><h3>締切が近づくと届く</h3><p>3日前、前日、当日の朝と夜。出し終わったら「提出済み」と送ると、その課題のお知らせは止まります。</p></li>
+    </ol>
+  </div>
+  <div class="talk" role="img" aria-label="LINEのトーク画面の見本。課題のスクショを送ると授業名と締切を読み取り、はいで登録、前日にお知らせが届く">
+    <div class="hd">Campus Task AI</div>
+    <div class="shot" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="msg bot">AIが2件の課題を見つけました
+1. 統計学／レポート1　11/28 23:59
+2. 英語／小テスト　12/1 9:00</div>
+    <div class="qr"><span>はい</span><span>修正</span><span>いいえ</span></div>
+    <div class="msg me">はい</div>
+    <div class="msg bot">⏰ 明日締切の課題（1件）
+統計学／レポート1　23:59
+提出したら「提出済み」と送ってください。</div>
+  </div>
+</div></section>
+
+<section id="share" class="share"><div class="wrap">
+  <div>
+    <h2 class="title">休んだ日の課題も、<br>同じ授業の人から届く。</h2>
+    <p class="sublead">誰かが課題を登録すると、同じ授業を取っている人にも自動で届きます。休んだ回や、聞き逃した課題に気づけるのがいちばん大きいところです。</p>
+  </div>
+  <div class="flow" aria-label="共有の流れ">
+    <div class="b b1">同じ授業の誰かが課題を登録<small>スクショを送って「はい」</small></div>
+    <div class="arrow"></div>
+    <div class="b b2">あなたにも自動で届く<small>自分では何もしなくてOK</small></div>
+  </div>
+</div></section>
+
+<section class="cmds"><div class="wrap">
+  <h2 class="title">LINEで送れる言葉</h2>
+  <p class="sublead">メニューを探さなくても、トークに送るだけで動きます。</p>
   <table>
-    <tr><th>「確認」</th><td>登録している課題の一覧</td></tr>
-    <tr><th>「提出済み」</th><td>出し終わった課題を完了にする</td></tr>
-    <tr><th>「weekly課題登録」</th><td>毎週ある課題を、決まった曜日に知らせる</td></tr>
-    <tr><th>「履修変更」</th><td>学期が変わったときに授業を登録し直す</td></tr>
-    <tr><th>「履歴」</th><td>直近2週間に出した課題</td></tr>
+    <tr><th><code>確認</code></th><td>登録している課題の一覧</td></tr>
+    <tr><th><code>提出済み</code></th><td>出し終わった課題を完了にする</td></tr>
+    <tr><th><code>weekly課題登録</code></th><td>毎週ある課題を、決まった曜日に知らせる</td></tr>
+    <tr><th><code>履修変更</code></th><td>学期が変わったときに授業を登録し直す</td></tr>
+    <tr><th><code>履歴</code></th><td>直近2週間に出した課題</td></tr>
   </table>
 </div></section>
 
-<section id="faq"><div class="wrap">
-  <h2>よく聞かれること</h2>
-  <dl class="faq">
-    <dt>お金は？</dt>
-    <dd>かかりません。</dd>
-    <dt>うちの大学でも使える？</dt>
-    <dd>最初に大学名を入れれば使えます。スクショで課題の内容と締切が読めるページなら大丈夫です。</dd>
-    <dt>毎週の課題のお知らせを止めたい</dt>
-    <dd>「ストップ」と送ると、課題ごとに止められます。</dd>
+<section id="faq" class="faq"><div class="wrap">
+  <h2 class="title">よく聞かれること</h2>
+  <dl>
+    <dt>お金はかかる？</dt><dd>かかりません。</dd>
+    <dt>うちの大学でも使える？</dt><dd>最初に大学名を入れれば使えます。スクショで課題の内容と締切が読めるページなら大丈夫です。</dd>
+    <dt>大学のIDやパスワードを入れる必要は？</dt><dd>ありません。スクショを送るだけなので、大学のアカウントとはつながっていません。</dd>
+    <dt>毎週の課題のお知らせを止めたい</dt><dd>「ストップ」と送ると、課題ごとに止められます。</dd>
   </dl>
   <p class="by">作った本人（大学生）が、自分の課題の管理に毎日使っています。</p>
 </div></section>
 
-<section class="cta"><div class="wrap">
-  <h2>次の課題から、送ってみてください</h2>
-  <a class="btn line" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_bottom_add">LINEで友だち追加</a>
-</div></section>
+<div class="last"><div class="wrap">
+  <div>
+    <h2>次の課題から、<br>スクショを送ってみてください。</h2>
+    <p>無料・アプリ不要。LINEで友だち追加するだけで始められます。</p>
+    <a class="btn btn-line" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_bottom_add">LINEで友だち追加</a>
+  </div>
+  <div class="qrbox"><img src="/campus-task-ai/line-qr.png" alt="Campus Task AI のLINE友だち追加QRコード">スマホで読み取り</div>
+</div></div>
 </main>
 
 <footer><div class="wrap">
-  <a href="/">AXIA トップ</a><a href="/campusmarket/">CampusMarket</a><a href="/privacy/">プライバシーポリシー</a><a href="/terms/">利用規約</a>
-  <p>© 2026 AXIA</p>
+  <div><a href="/">AXIA トップ</a><a href="/campusmarket/">CampusMarket</a><a href="/privacy/">プライバシーポリシー</a><a href="/terms/">利用規約</a></div>
+  <span>© 2026 AXIA</span>
 </div></footer>
+<script>
+// 動きを減らす設定の人には自動再生しない
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('video.ad').forEach(function(v){ v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+}
+</script>
 </body>
 </html>
