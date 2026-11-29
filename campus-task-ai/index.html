@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GERXXRBW3Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-GERXXRBW3Q');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Task AI｜課題のスクショを送るだけのLINE課題管理｜AXIA</title>
+<meta name="description" content="Campus Task AI は、課題のスクショをLINEに送るだけで締切を登録し、前日・当日にリマインドしてくれる大学生向けの課題管理ボットです。同じ授業の人と課題を共有できます。無料。">
+<link rel="canonical" href="https://www.officialaxia.com/campus-task-ai/">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<style>
+:root{--ink:#1f2328;--sub:#5f6670;--line:#dde1e5;--gray:#f4f5f6;--line-green:#06C755;--chat:#8cabd8}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.8;-webkit-text-size-adjust:100%}
+a{color:var(--ink)}
+:focus-visible{outline:3px solid var(--line-green);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+header a{color:var(--ink);text-decoration:none}
+.brand{font-weight:700;letter-spacing:.08em}
+header nav{display:flex;align-items:center}
+header nav a{font-size:14px;margin-left:20px;color:var(--sub)}
+header nav a.add{color:#fff;background:var(--line-green);font-weight:700;border-radius:4px;padding:6px 14px;white-space:nowrap}
+.hero{background:var(--gray);padding:56px 0 64px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1fr 330px;gap:48px;align-items:center}
+.kind{color:var(--sub);font-size:14px;margin:0 0 10px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.35;margin:0 0 16px}
+.lead{font-size:17px;color:var(--sub);margin:0 0 28px;max-width:32em}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:700;padding:13px 24px;border-radius:4px;text-decoration:none;margin:0 10px 10px 0;border:1px solid var(--ink)}
+.btn.line{background:var(--line-green);border-color:var(--line-green);font-size:17px;padding:15px 28px}
+.btn.ghost{background:#fff;color:var(--ink)}
+.free{font-size:14px;color:var(--sub);margin:6px 0 0}
+/* LINEのトーク画面の見本 */
+.talk{background:var(--chat);border-radius:18px;padding:16px 14px;display:flex;flex-direction:column;gap:10px;box-shadow:0 12px 30px rgba(20,30,40,.1)}
+.msg{max-width:84%;padding:9px 12px;border-radius:14px;font-size:14px;line-height:1.6;white-space:pre-line}
+.me{align-self:flex-end;background:#85e249;border-top-right-radius:4px}
+.bot{align-self:flex-start;background:#fff;border-top-left-radius:4px}
+.shot{align-self:flex-end;width:62%;height:92px;border-radius:10px;background:#fff;border:3px solid #fff;display:grid;grid-template-rows:repeat(4,1fr);gap:4px;padding:6px}
+.shot i{background:#e6e9ee;border-radius:3px}
+.shot i:nth-child(2){width:70%}.shot i:nth-child(4){width:55%}
+section{padding:64px 0}
+h2{font-size:26px;margin:0 0 8px}
+.h2sub{color:var(--sub);margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:4px;padding:22px}
+.card h3{font-size:17px;margin:0 0 6px}
+.card p{margin:0;color:var(--sub);font-size:15px}
+.num{display:inline-block;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;text-align:center;line-height:30px;font-weight:700;font-size:14px;margin-bottom:10px}
+.alt{background:var(--gray);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
+th,td{border:1px solid var(--line);padding:11px 14px;text-align:left;vertical-align:top}
+th{background:var(--gray);width:34%;font-weight:600;white-space:nowrap}
+dl.faq dt{font-weight:700;margin-top:18px}
+dl.faq dd{margin:4px 0 0;color:var(--sub)}
+.cta{background:var(--gray);text-align:center;border-top:1px solid var(--line)}
+footer{background:#fff;border-top:1px solid var(--line);color:var(--sub);font-size:13px;padding:28px 0}
+footer a{color:var(--sub);margin-right:18px}
+@media (max-width:760px){
+  .hero .wrap{grid-template-columns:1fr;gap:28px}
+  .grid{grid-template-columns:1fr}
+  header nav a:not(.keep){display:none}
+  header nav a{margin-left:12px}
+  th{white-space:normal}
+  section{padding:48px 0}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/">AXIA</a>
+  <nav><a href="#how">使い方</a><a href="#share">課題の共有</a><a href="#faq">よくある質問</a><a class="add keep" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_header_add">友だち追加</a></nav>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <p class="kind">Campus Task AI｜大学生向けのLINE課題管理</p>
+    <h1>課題は、スクショを<br>LINEに送るだけ。</h1>
+    <p class="lead">授業の課題ページをスクショしてLINEに送ると、授業名・課題名・締切を読み取って登録します。締切の3日前・前日・当日の朝と夜にLINEでお知らせ。もう「明日締切だった」で焦りません。</p>
+    <a class="btn line" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_hero_add">LINEで友だち追加する</a>
+    <p class="free">無料で使えます。アプリのインストールはいりません。</p>
+  </div>
+  <div class="talk" role="img" aria-label="LINEのトーク画面の見本。課題のスクショを送ると、授業名と締切を読み取って登録し、前日にリマインドが届く">
+    <div class="shot" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="msg bot">以下の課題を登録しますか？
+📚 情報社会論
+📝 第6回 小レポート
+📅 11/30 23:59</div>
+    <div class="msg me">はい</div>
+    <div class="msg bot">⏰ 明日締切の課題（1件）
+📚 情報社会論
+📝 第6回 小レポート
+提出したら「提出済み」と送ってください。</div>
+  </div>
+</div></div>
+
+<section id="how"><div class="wrap">
+  <h2>使い方</h2>
+  <p class="h2sub">最初の設定は1分ほど。あとはスクショを送るだけです。</p>
+  <div class="grid">
+    <div class="card"><span class="num">1</span><h3>友だち追加して大学を選ぶ</h3><p>大学・学部・学年を登録します。時間割や履修登録の画面のスクショを送ると、受けている授業もまとめて登録できます。</p></div>
+    <div class="card"><span class="num">2</span><h3>課題のスクショを送る</h3><p>課題のお知らせや提出ページをスクショして送るだけ。授業名・課題名・締切を読み取って、確認してから登録します。</p></div>
+    <div class="card"><span class="num">3</span><h3>締切前にLINEでお知らせ</h3><p>3日前・前日・当日にリマインドが届きます。出したら「提出済み」と送れば、その課題のお知らせは止まります。</p></div>
+  </div>
+</div></section>
+
+<section id="share" class="alt"><div class="wrap">
+  <h2>同じ授業の人と、課題を共有</h2>
+  <p class="h2sub">誰かが課題を登録すると、同じ授業を取っている人にも「同じ授業の人が課題を共有しました」と届きます。自分が見落としていた課題にも気づけます。</p>
+  <table>
+    <tr><th>「確認」</th><td>登録している課題を一覧で見る</td></tr>
+    <tr><th>「提出済み」</th><td>出し終わった課題を完了にする</td></tr>
+    <tr><th>「weekly課題登録」</th><td>毎週決まった曜日にある課題をリマインドする</td></tr>
+    <tr><th>「履修変更」</th><td>学期が変わったら、受けている授業を登録し直す</td></tr>
+    <tr><th>「履歴」</th><td>直近2週間に提出した課題を見る</td></tr>
+  </table>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>よくある質問</h2>
+  <dl class="faq">
+    <dt>お金はかかりますか？</dt>
+    <dd>無料です。</dd>
+    <dt>どの大学でも使えますか？</dt>
+    <dd>大学名を入力すれば、どの大学でも使えます。スクショから読み取れる形式の課題ページであれば、学部や学年も問いません。</dd>
+    <dt>読み取りが間違っていたら？</dt>
+    <dd>登録する前に内容を確認する画面が出ます。違っていればキャンセルして送り直すか、日付を「10/15 13:00」のように送って直せます。</dd>
+    <dt>リマインドを止めたいときは？</dt>
+    <dd>「提出済み」と送ればその課題のお知らせは止まります。毎週の課題のリマインドは「ストップ」で個別に止められます。</dd>
+  </dl>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <h2>次の締切から、LINEに任せよう</h2>
+  <p class="h2sub">友だち追加して、課題のスクショを1枚送るところから。</p>
+  <a class="btn line" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_bottom_add">LINEで友だち追加する</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <a href="/">AXIA トップ</a><a href="/campusmarket/">CampusMarket</a><a href="/privacy/">プライバシーポリシー</a><a href="/terms/">利用規約</a>
+  <p>© 2026 AXIA</p>
+</div></footer>
+</body>
+</html>
