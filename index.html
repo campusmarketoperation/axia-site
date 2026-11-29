@@ -1168,6 +1168,26 @@
     .footer-links { flex-wrap: wrap; justify-content: center; gap: 10px 20px; }
     .phone-mockup { display: none; }
   }
+
+  /* ============ 自社サービス ============ */
+  #products { position: relative; z-index: 1; padding: 100px 48px; }
+  .products-inner { max-width: 1100px; margin: 0 auto; }
+  .product-list { list-style: none; margin: 48px 0 0; padding: 0; border-top: 1px solid rgba(30,111,186,0.25); }
+  .product-row { display: grid; grid-template-columns: 240px 1fr auto; grid-template-areas: "head desc links" "for desc links"; column-gap: 40px; row-gap: 4px; padding: 32px 0; border-bottom: 1px solid rgba(30,111,186,0.25); align-items: start; }
+  .product-head { grid-area: head; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .product-name { font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 18px; letter-spacing: 0.08em; color: var(--white); }
+  .product-state { font-size: 11px; letter-spacing: 0.08em; color: var(--accent-gold); border: 1px solid rgba(184,164,114,0.45); border-radius: 2px; padding: 2px 8px; }
+  .product-for { grid-area: for; margin: 0; font-size: 12px; color: var(--blue-light); letter-spacing: 0.06em; }
+  .product-desc { grid-area: desc; margin: 0; font-size: 14px; line-height: 2; color: var(--silver); max-width: 34em; }
+  .product-links { grid-area: links; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; padding-top: 4px; }
+  .product-links a { font-size: 13px; color: var(--silver-light); text-decoration: none; border-bottom: 1px solid rgba(74,163,232,0.5); padding-bottom: 2px; white-space: nowrap; }
+  .product-links a:hover { color: var(--blue-light); }
+  .product-links a:focus-visible { outline: 2px solid var(--blue-light); outline-offset: 3px; }
+  @media (max-width: 860px) {
+    #products { padding: 72px 24px; }
+    .product-row { grid-template-columns: 1fr; grid-template-areas: "head" "for" "desc" "links"; row-gap: 8px; padding: 26px 0; }
+    .product-links { flex-direction: row; flex-wrap: wrap; gap: 18px; }
+  }
 </style>
 </head>
 <body>
@@ -1183,7 +1203,7 @@
   </a>
   <ul class="nav-links">
     <li><a href="#services">事業</a></li>
-    <li><a href="#axia-shift">AXIA Shift</a></li>
+    <li><a href="#products">自社サービス</a></li>
     <li><a href="#ai-system">AIシステム</a></li>
     <li><a href="#flow">導入の流れ</a></li>
     <li><a href="#profile">代表</a></li>
@@ -1285,44 +1305,50 @@
         </div>
       </div>
 
-      <div class="service-card reveal" style="transition-delay:0.4s">
-        <div class="service-number">04 / Support</div>
-        <div class="service-name">Campus Market</div>
-        <div class="service-name-jp">学生向けフリマアプリ</div>
-        <p class="service-desc">
-          大学生専用の安心・安全なフリマプラットフォーム。大学コミュニティを活かした教科書・部活用品・イベントチケットの売買を支援します。
-        </p>
-        <div class="service-tagline">
-          「大学生という強みを、最大化する」
-        </div>
-      </div>
-
-      <!-- AXIA Shift: Product -->
-      <div class="service-card reveal" id="axia-shift" style="transition-delay:0.5s">
-        <div style="display:flex;align-items:center;gap:10px;margin-bottom:24px;">
-          <div class="service-number" style="margin:0;">05 / Product</div>
-          <span style="font-family:'Montserrat',sans-serif;font-size:9px;letter-spacing:0.25em;background:rgba(184,164,114,0.12);border:1px solid rgba(184,164,114,0.4);color:var(--accent-gold);padding:3px 10px;border-radius:2px;text-transform:uppercase;">New</span>
-        </div>
-        <div class="service-name">AXIA Shift</div>
-        <div class="service-name-jp">飲食店向けシフト管理システム</div>
-        <p class="service-desc">
-          LINEでスタッフのシフト希望を集め、ブラウザでシフト表を作成・確定してLINEで配信。半月ごとのシフト作成にかかる店長の手間を大幅に減らします。系列店・複数店舗の運用にも対応した月額制サービスです。
-        </p>
-        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;">
-          <span style="font-size:11px;letter-spacing:0.08em;background:rgba(30,111,186,0.1);border:1px solid rgba(30,111,186,0.25);color:rgba(200,212,224,0.8);padding:4px 12px;border-radius:2px;">LINEでシフト提出</span>
-          <span style="font-size:11px;letter-spacing:0.08em;background:rgba(30,111,186,0.1);border:1px solid rgba(30,111,186,0.25);color:rgba(200,212,224,0.8);padding:4px 12px;border-radius:2px;">希望の自動集計</span>
-          <span style="font-size:11px;letter-spacing:0.08em;background:rgba(30,111,186,0.1);border:1px solid rgba(30,111,186,0.25);color:rgba(200,212,224,0.8);padding:4px 12px;border-radius:2px;">複数店舗対応</span>
-        </div>
-        <div class="service-tagline" style="margin-bottom:28px;">
-          「シフト作りを、店長の仕事から外す。」
-        </div>
-        <a href="https://lin.ee/i9Oq13e" class="btn-primary" style="padding:12px 28px;font-size:12px;">
-          導入・デモのご相談 →
-        </a>
-        <a href="/axia-shift/" style="display:inline-block;margin-left:16px;font-size:12px;letter-spacing:0.08em;color:var(--accent-gold);text-decoration:none;border-bottom:1px solid rgba(184,164,114,0.4);padding-bottom:2px;">機能・料金を見る</a>
-      </div>
-
     </div>
+  </div>
+</section>
+
+<!-- ============ 自社サービス ============ -->
+<section id="products">
+  <div class="products-inner">
+    <div class="services-header reveal">
+      <div class="section-label">Our Products</div>
+      <h2 class="section-title">自社サービス</h2>
+      <p class="section-body">受託開発で見えた現場の困りごとを、自分たちのサービスとして形にしています。</p>
+    </div>
+    <ul class="product-list">
+      <li class="product-row" id="axia-shift">
+        <div class="product-head"><span class="product-name">AXIA Shift</span><span class="product-state">提供中</span></div>
+        <p class="product-for">飲食店・飲食チェーン向け</p>
+        <p class="product-desc">LINEでアルバイトのシフト希望を集め、店長はブラウザで表を作って確定・配信。系列店どうしのヘルプ調整にも対応したシフト管理サービスです。</p>
+        <div class="product-links"><a href="/axia-shift/">機能・料金を見る</a><a href="https://axia-shift.vercel.app/login">ログイン</a></div>
+      </li>
+      <li class="product-row">
+        <div class="product-head"><span class="product-name">AXIA Sign</span><span class="product-state">提供中</span></div>
+        <p class="product-for">警備会社向け</p>
+        <p class="product-desc">現場でお客様に指でサインしてもらい、署名済みの伝票PDFを元請けへ自動で送る電子伝票。紙の回収・FAX・月末の手入力をなくします。</p>
+        <div class="product-links"><a href="https://axia-sign-lp.vercel.app/">詳しく見る</a><a href="https://axia-sign.vercel.app/">ログイン</a></div>
+      </li>
+      <li class="product-row">
+        <div class="product-head"><span class="product-name">AkiBoard</span><span class="product-state">掲載店募集中</span></div>
+        <p class="product-for">飲食店と、今夜お店を探している人向け</p>
+        <p class="product-desc">お店の「今夜の空き状況」をその場で公開し、近くにいるお客さんの画面に近い順で並べるサービス。大阪で最初の掲載店を募集しています。</p>
+        <div class="product-links"><a href="/akiboard/">お店の方へ</a><a href="https://www.akiboard.jp/">空いているお店を探す</a></div>
+      </li>
+      <li class="product-row">
+        <div class="product-head"><span class="product-name">Campus Task AI</span><span class="product-state">無料</span></div>
+        <p class="product-for">大学生向け</p>
+        <p class="product-desc">課題のスクショをLINEに送るだけで締切を登録し、3日前・前日・当日にお知らせ。同じ授業の人とも課題を共有できます。</p>
+        <div class="product-links"><a href="/campus-task-ai/">使い方を見る</a></div>
+      </li>
+      <li class="product-row">
+        <div class="product-head"><span class="product-name">CampusMarket</span><span class="product-state">大学生専用</span></div>
+        <p class="product-for">大学生向け</p>
+        <p class="product-desc">大学生だけが使えるフリマ。授業名から教科書を探せて、受け渡しは学内で。先輩のノートや情報を共有する掲示板もあります。</p>
+        <div class="product-links"><a href="/campusmarket/">詳しく見る</a></div>
+      </li>
+    </ul>
   </div>
 </section>
 
@@ -1613,7 +1639,7 @@
   </div>
   <ul class="footer-links">
     <li><a href="#services">事業内容</a></li>
-    <li><a href="#axia-shift">AXIA Shift</a></li>
+    <li><a href="#products">自社サービス</a></li>
     <li><a href="#ai-system">AIシステム</a></li>
     <li><a href="#flow">導入の流れ</a></li>
     <li><a href="#profile">代表紹介</a></li>
