@@ -73,70 +73,74 @@ footer a{color:var(--sub);margin-right:18px}
   header nav a{margin-left:12px}
   section{padding:48px 0}
 }
+
+.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:3em 1fr;gap:8px;padding:18px 0;border-bottom:1px solid var(--line)}
+.steps li b{font-size:20px}
+.steps h3{margin:0 0 2px;font-size:17px}
+.steps p{margin:0;color:var(--sub);font-size:15px}
+.prose{max-width:38em}
+.prose p{margin:0 0 14px}
+.by{font-size:14px;color:var(--sub);border-left:3px solid var(--line);padding-left:12px;margin:24px 0 0}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <a class="brand" href="/">AXIA</a>
-  <nav><a href="#how">使い方</a><a href="#why">掲載のメリット</a><a href="#faq">よくある質問</a><a class="keep" href="https://www.akiboard.jp/">お客さん向けページ</a><a class="nav-login keep" href="https://www.akiboard.jp/store">店舗ログイン</a></nav>
+  <nav><a href="#how">使い方</a><a href="#why">作った理由</a><a href="#faq">よく聞かれること</a><a class="keep" href="https://www.akiboard.jp/">お客さん向けページ</a><a class="nav-login keep" href="https://www.akiboard.jp/store">店舗ログイン</a></nav>
 </div></header>
 
 <main>
 <div class="hero"><div class="wrap">
   <div>
-    <p class="kind">AkiBoard｜飲食店の方へ</p>
-    <h1>今夜の空席を、<br>近くにいるお客さんへ。</h1>
-    <p class="lead">AkiBoard は、お店の「今の空き状況」をその場で公開できるサービスです。予約が埋まらなかった日も、急なキャンセルが出た日も、近くで店を探している人の画面にすぐ並びます。大阪で、最初の掲載店を募集しています。</p>
-    <a class="btn" href="https://www.akiboard.jp/store" data-cta="akiboard_signup">店舗を登録する</a><a class="btn line" href="https://lin.ee/i9Oq13e" data-cta="akiboard_line">LINEで相談する</a>
+    <h1>「今日、空いてます」を<br>近くにいる人に。</h1>
+    <p class="lead">AkiBoard（アキボード）は、飲食店がその日の空き状況をスマホから出して、近くで店を探している人に見てもらうためのサービスです。キャンセルが出た夜や、予約が少ない平日に使ってもらうことを考えて作っています。</p>
+    <a class="btn" href="https://www.akiboard.jp/store" data-cta="akiboard_signup">店舗を登録する</a><a class="btn line" href="https://lin.ee/i9Oq13e" data-cta="akiboard_line">LINEで話を聞く</a>
   </div>
   <div class="phone" role="img" aria-label="お客さんの画面の見本。近くのお店が近い順に並び、空きありや残りわずかと表示されている">
     <div class="bar"><span>近い順</span><span>いま空いているお店</span></div>
     <div class="shop"><div class="top"><b>大衆酒場 〇〇</b><span class="st ok">空きあり</span></div><div class="meta">徒歩3分・2名席 2卓・22時まで受付</div></div>
     <div class="shop"><div class="top"><b>炭火焼鳥 △△</b><span class="st few">残りわずか</span></div><div class="meta">徒歩6分・カウンター 3席</div></div>
-    <div class="shop"><div class="top"><b>ビストロ □□</b><span class="st ok">空きあり</span></div><div class="meta">徒歩9分・4名席 1卓・「ワイン1杯サービス」</div></div>
+    <div class="shop"><div class="top"><b>ビストロ □□</b><span class="st ok">空きあり</span></div><div class="meta">徒歩9分・4名席 1卓・ワイン1杯サービス</div></div>
   </div>
 </div></div>
 
 <section id="how"><div class="wrap">
-  <h2>お店がやることは、空き状況を入れて公開するだけ</h2>
-  <p class="h2sub">スマホから、営業中の手の空いたタイミングで1分ほどで済みます。</p>
-  <div class="grid">
-    <div class="card"><span class="num">1</span><h3>店舗を登録する</h3><p>メールアドレスで登録し、店名と住所を入れます。住所は、お客さんの画面で近い順に並べるために使います。</p></div>
-    <div class="card"><span class="num">2</span><h3>今夜の空きを入れて公開</h3><p>席の種類と卓数（2名席・4名席・カウンターなど）、受付時間、ひとことメモを入れて「今すぐ公開する」を押します。</p></div>
-    <div class="card"><span class="num">3</span><h3>埋まったら取り消すだけ</h3><p>まだ空いていればボタン1つで1時間延長、埋まったら公開を取り消します。予約サイトのような細かい在庫管理はいりません。</p></div>
-  </div>
+  <h2>お店側の操作</h2>
+  <p class="h2sub">営業中に手が空いたとき、スマホで済ませられるようにしています。</p>
+  <ol class="steps">
+    <li><b>1</b><div><h3>店舗を登録する</h3><p>メールアドレスで登録して、店名と住所を入れます。住所は、お客さんの画面で近い順に並べるのに使います。</p></div></li>
+    <li><b>2</b><div><h3>その日の空きを入れて公開する</h3><p>2名席が何卓、カウンターが何席、何時まで受け付けるか、ひとことメモ。入れたら「今すぐ公開する」を押します。</p></div></li>
+    <li><b>3</b><div><h3>埋まったら取り消す</h3><p>まだ空いていれば1時間延長、埋まったら公開を取り消し。予約サイトのような在庫の管理はありません。</p></div></li>
+  </ol>
 </div></section>
 
-<section id="why" class="alt"><div class="wrap">
-  <h2>こんなお店に向いています</h2>
-  <p class="h2sub">「今日は空いているのに、それを知らせる手段がない」をなくすためのサービスです。</p>
-  <ul class="list">
-    <li>当日の急なキャンセルや、予約が入らなかった日の空席を、その日のうちに埋めたい</li>
-    <li>予約サイトは手数料や設定が重く、当日の空きまでは載せていない</li>
-    <li>InstagramやXで「本日空いてます」と投稿しても、近くにいる人に届いている実感がない</li>
-    <li>駅の近くで、二軒目やふらっと入れるお店を探しているお客さんに見つけてほしい</li>
-  </ul>
+<section id="why" class="alt"><div class="wrap prose">
+  <h2>作った理由</h2>
+  <p>飲食店には「今日は空いてるのにな」という夜があります。InstagramやXに「本日空いてます」と出しても、見てくれるのはもともとのフォロワーで、いま店の近くを歩いている人にはなかなか届きません。</p>
+  <p>反対に、二軒目を探している人や、仕事帰りにふらっと入れる店を探している人は、「今から入れる店」を知る方法がありません。その間をつなぐ、いちばんシンプルな形として作ったのが AkiBoard です。</p>
+  <p class="by">作っている人：谷屋 海斗（AXIA）。大阪で、まだ掲載店がゼロのところから始めています。</p>
 </div></section>
 
 <section id="faq"><div class="wrap">
-  <h2>よくある質問</h2>
+  <h2>よく聞かれること</h2>
   <dl class="faq">
-    <dt>費用はかかりますか？</dt>
-    <dd>いまは大阪で最初の掲載店を募集している段階です。掲載の条件と費用は、登録前にLINEで個別にご案内します。知らないうちに料金が発生することはありません。</dd>
-    <dt>予約の受付までするサービスですか？</dt>
-    <dd>いまは「空いていることを知らせる」ところまでです。お客さんはお店に電話するか、そのまま来店します。</dd>
-    <dt>毎日入力しないといけませんか？</dt>
-    <dd>いいえ。空きがある日だけ、公開したいときに入れてください。公開しない日は何もしなくて大丈夫です。</dd>
-    <dt>どのエリアのお店が対象ですか？</dt>
-    <dd>まずは大阪市内のお店からはじめています。ほかの地域のお店もご相談ください。</dd>
+    <dt>お金はかかる？</dt>
+    <dd>最初の掲載店を探している段階なので、条件は登録の前にLINEで直接お伝えします。知らないうちに料金が発生することはありません。</dd>
+    <dt>予約まで受け付ける？</dt>
+    <dd>今は「空いている」と知らせるところまでです。お客さんはお店に電話するか、そのまま来店します。</dd>
+    <dt>毎日入れないといけない？</dt>
+    <dd>いいえ。出したい日だけで大丈夫です。</dd>
+    <dt>大阪以外のお店は？</dt>
+    <dd>今は大阪市内から始めていますが、ほかの地域でも相談してください。</dd>
   </dl>
 </div></section>
 
 <section class="cta"><div class="wrap">
-  <h2>まずは話を聞いてみる、からでも大丈夫です</h2>
-  <p class="h2sub">運営しているAXIAの谷屋が、直接ご説明します。</p>
-  <a class="btn" href="https://www.akiboard.jp/store" data-cta="akiboard_signup_bottom">店舗を登録する</a><a class="btn line" href="https://lin.ee/i9Oq13e" data-cta="akiboard_line_bottom">LINEで相談する</a>
-  <p class="note">お客さん向けの画面は <a href="https://www.akiboard.jp/">akiboard.jp</a> からご覧いただけます。</p>
+  <h2>気になったら、LINEで一言ください</h2>
+  <p class="h2sub">登録の前に、画面を見せながら説明します。</p>
+  <a class="btn" href="https://www.akiboard.jp/store" data-cta="akiboard_signup_bottom">店舗を登録する</a><a class="btn line" href="https://lin.ee/i9Oq13e" data-cta="akiboard_line_bottom">LINEで話を聞く</a>
+  <p class="note">お客さん向けの画面は <a href="https://www.akiboard.jp/">akiboard.jp</a> です。</p>
 </div></section>
 </main>
 

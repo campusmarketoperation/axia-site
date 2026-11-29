@@ -66,22 +66,31 @@ footer a{color:var(--sub);margin-right:18px}
   header nav a{margin-left:12px}
   section{padding:48px 0}
 }
+
+.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:3em 1fr;gap:8px;padding:18px 0;border-bottom:1px solid var(--line)}
+.steps li b{font-size:20px}
+.steps h3{margin:0 0 2px;font-size:17px}
+.steps p{margin:0;color:var(--sub);font-size:15px}
+.prose{max-width:38em}
+.prose p{margin:0 0 14px}
+.by{font-size:14px;color:var(--sub);border-left:3px solid var(--line);padding-left:12px;margin:24px 0 0}
+.free{font-size:14px;color:var(--sub);margin:6px 0 0}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <a class="brand" href="/">AXIA</a>
-  <nav><a href="#features">できること</a><a href="#faq">よくある質問</a><a class="open keep" href="https://campusmarket-3f579.web.app/" data-cta="cm_header_open">アプリを開く</a></nav>
+  <nav><a href="#features">できること</a><a href="#faq">よく聞かれること</a><a class="open keep" href="https://campusmarket-3f579.web.app/" data-cta="cm_header_open">アプリを開く</a></nav>
 </div></header>
 
 <main>
 <div class="hero"><div class="wrap">
   <div>
-    <p class="kind">CampusMarket｜大学生専用のフリマ</p>
-    <h1>使い終わった教科書を、<br>次に受ける後輩へ。</h1>
-    <p class="lead">CampusMarket は、大学生だけが使えるフリマです。授業名から教科書を探せて、受け渡しは学内で。送料も、知らない人とのやり取りの不安もありません。</p>
+    <h1>教科書は、<br>同じ大学の先輩から買う。</h1>
+    <p class="lead">CampusMarket は大学生だけが使えるフリマです。授業の名前で教科書を探せて、受け渡しは大学の中。配送も送料もいりません。</p>
     <a class="btn" href="https://campusmarket-3f579.web.app/" data-cta="cm_hero_open">CampusMarket を開く</a>
-    <p class="kind">ブラウザで開けます。ホーム画面に追加すればアプリのように使えます。</p>
+    <p class="free">ブラウザで開けます。ホーム画面に追加しておくとアプリのように使えます。</p>
   </div>
   <div class="item" role="img" aria-label="出品の見本。授業名のタグが付いた教科書が、学内受け渡しで出品されている">
     <div class="cover"><div class="book">経済学<br>入門<br><br>第3版</div></div>
@@ -94,32 +103,26 @@ footer a{color:var(--sub);margin-right:18px}
   </div>
 </div></div>
 
-<section id="features"><div class="wrap">
+<section id="features"><div class="wrap prose">
   <h2>できること</h2>
-  <p class="h2sub">大学の中で完結するから、安くて、早くて、安心です。</p>
-  <div class="grid">
-    <div class="card"><h3>授業名で教科書を探す</h3><p>本のタイトルを知らなくても、受ける授業の名前から、その授業で使う教科書を探せます。</p></div>
-    <div class="card"><h3>学内で受け渡し</h3><p>受け渡しは学内で。配送の手間も送料もかかりません。</p></div>
-    <div class="card"><h3>先輩ノートの掲示板</h3><p>授業のノートや、履修・テストの情報を先輩から後輩へ共有できる掲示板があります。</p></div>
-    <div class="card"><h3>「後輩優先」の目印</h3><p>出品に「後輩優先」の目印を付けられます。その授業をこれから受ける人に届きやすくなります。</p></div>
-  </div>
+  <p><b>授業名で探せる。</b>教科書のタイトルが分からなくても、受ける授業の名前から、その授業で使う本を探せます。</p>
+  <p><b>受け渡しは学内で。</b>大学の中の受け渡しボックスでやり取りします。郵送の手間もお金もかかりません。</p>
+  <p><b>先輩ノートの掲示板。</b>授業のノートや、履修・テストの情報を先輩が残しておける掲示板があります。</p>
+  <p><b>「後輩優先」の目印。</b>出品に目印を付けておくと、その授業をこれから受ける後輩に届きやすくなります。</p>
 </div></section>
 
 <section id="faq" class="alt"><div class="wrap">
-  <h2>よくある質問</h2>
+  <h2>よく聞かれること</h2>
   <dl class="faq">
-    <dt>誰でも使えますか？</dt>
-    <dd>大学生専用のサービスです。学生以外の方は登録できません。</dd>
-    <dt>教科書以外も出品できますか？</dt>
-    <dd>部活やサークルの用品、イベントのチケットなど、大学生活で使うものを出品できます。</dd>
-    <dt>アプリのダウンロードは必要ですか？</dt>
-    <dd>いいえ。スマホのブラウザで開けます。ホーム画面に追加すると、アプリと同じように使えます。</dd>
+    <dt>誰でも使える？</dt>
+    <dd>大学生専用です。学生以外の人は登録できません。</dd>
+    <dt>教科書以外も出せる？</dt>
+    <dd>部活やサークルの道具、イベントのチケットなど、大学生活で使うものなら出品できます。</dd>
   </dl>
 </div></section>
 
 <section class="cta"><div class="wrap">
-  <h2>次の学期の教科書は、先輩から</h2>
-  <p class="h2sub">使い終わった教科書がある人も、これから買う人も。</p>
+  <h2>使わなくなった教科書、まだ家にありませんか</h2>
   <a class="btn" href="https://campusmarket-3f579.web.app/" data-cta="cm_bottom_open">CampusMarket を開く</a>
 </div></section>
 </main>

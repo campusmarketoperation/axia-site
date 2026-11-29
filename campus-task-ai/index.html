@@ -72,22 +72,30 @@ footer a{color:var(--sub);margin-right:18px}
   th{white-space:normal}
   section{padding:48px 0}
 }
+
+.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:3em 1fr;gap:8px;padding:18px 0;border-bottom:1px solid var(--line)}
+.steps li b{font-size:20px}
+.steps h3{margin:0 0 2px;font-size:17px}
+.steps p{margin:0;color:var(--sub);font-size:15px}
+.prose{max-width:38em}
+.prose p{margin:0 0 14px}
+.by{font-size:14px;color:var(--sub);border-left:3px solid var(--line);padding-left:12px;margin:24px 0 0}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <a class="brand" href="/">AXIA</a>
-  <nav><a href="#how">使い方</a><a href="#share">課題の共有</a><a href="#faq">よくある質問</a><a class="add keep" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_header_add">友だち追加</a></nav>
+  <nav><a href="#how">使い方</a><a href="#share">課題の共有</a><a href="#faq">よく聞かれること</a><a class="add keep" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_header_add">友だち追加</a></nav>
 </div></header>
 
 <main>
 <div class="hero"><div class="wrap">
   <div>
-    <p class="kind">Campus Task AI｜大学生向けのLINE課題管理</p>
-    <h1>課題は、スクショを<br>LINEに送るだけ。</h1>
-    <p class="lead">授業の課題ページをスクショしてLINEに送ると、授業名・課題名・締切を読み取って登録します。締切の3日前・前日・当日の朝と夜にLINEでお知らせ。もう「明日締切だった」で焦りません。</p>
-    <a class="btn line" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_hero_add">LINEで友だち追加する</a>
-    <p class="free">無料で使えます。アプリのインストールはいりません。</p>
+    <h1>課題のスクショを、<br>LINEに送っておくだけ。</h1>
+    <p class="lead">Campus Task AI は、課題の締切を忘れないためのLINEボットです。課題のページをスクショして送ると、授業名と締切を読み取って覚えておき、締切が近づいたらLINEで教えてくれます。</p>
+    <a class="btn line" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_hero_add">LINEで友だち追加</a>
+    <p class="free">無料。アプリを入れる必要はありません。</p>
   </div>
   <div class="talk" role="img" aria-label="LINEのトーク画面の見本。課題のスクショを送ると、授業名と締切を読み取って登録し、前日にリマインドが届く">
     <div class="shot" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -105,44 +113,41 @@ footer a{color:var(--sub);margin-right:18px}
 
 <section id="how"><div class="wrap">
   <h2>使い方</h2>
-  <p class="h2sub">最初の設定は1分ほど。あとはスクショを送るだけです。</p>
-  <div class="grid">
-    <div class="card"><span class="num">1</span><h3>友だち追加して大学を選ぶ</h3><p>大学・学部・学年を登録します。時間割や履修登録の画面のスクショを送ると、受けている授業もまとめて登録できます。</p></div>
-    <div class="card"><span class="num">2</span><h3>課題のスクショを送る</h3><p>課題のお知らせや提出ページをスクショして送るだけ。授業名・課題名・締切を読み取って、確認してから登録します。</p></div>
-    <div class="card"><span class="num">3</span><h3>締切前にLINEでお知らせ</h3><p>3日前・前日・当日にリマインドが届きます。出したら「提出済み」と送れば、その課題のお知らせは止まります。</p></div>
-  </div>
+  <ol class="steps">
+    <li><b>1</b><div><h3>友だち追加して、大学と学部を送る</h3><p>時間割や履修登録の画面のスクショを送ると、取っている授業もまとめて登録できます。</p></div></li>
+    <li><b>2</b><div><h3>課題が出たらスクショを送る</h3><p>読み取った内容が合っているか確認してから登録します。違っていたら「10/15 13:00」のように日付を送れば直せます。</p></div></li>
+    <li><b>3</b><div><h3>締切が近づくと届く</h3><p>3日前、前日、当日の朝と夜。出し終わったら「提出済み」と送ると、その課題のお知らせは止まります。</p></div></li>
+  </ol>
 </div></section>
 
 <section id="share" class="alt"><div class="wrap">
-  <h2>同じ授業の人と、課題を共有</h2>
-  <p class="h2sub">誰かが課題を登録すると、同じ授業を取っている人にも「同じ授業の人が課題を共有しました」と届きます。自分が見落としていた課題にも気づけます。</p>
+  <h2>同じ授業の人と共有される</h2>
+  <p class="h2sub">誰かが課題を登録すると、同じ授業を取っている人にも届きます。休んだ回の課題に気づけるのは、これが一番大きいと思っています。</p>
   <table>
-    <tr><th>「確認」</th><td>登録している課題を一覧で見る</td></tr>
+    <tr><th>「確認」</th><td>登録している課題の一覧</td></tr>
     <tr><th>「提出済み」</th><td>出し終わった課題を完了にする</td></tr>
-    <tr><th>「weekly課題登録」</th><td>毎週決まった曜日にある課題をリマインドする</td></tr>
-    <tr><th>「履修変更」</th><td>学期が変わったら、受けている授業を登録し直す</td></tr>
-    <tr><th>「履歴」</th><td>直近2週間に提出した課題を見る</td></tr>
+    <tr><th>「weekly課題登録」</th><td>毎週ある課題を、決まった曜日に知らせる</td></tr>
+    <tr><th>「履修変更」</th><td>学期が変わったときに授業を登録し直す</td></tr>
+    <tr><th>「履歴」</th><td>直近2週間に出した課題</td></tr>
   </table>
 </div></section>
 
 <section id="faq"><div class="wrap">
-  <h2>よくある質問</h2>
+  <h2>よく聞かれること</h2>
   <dl class="faq">
-    <dt>お金はかかりますか？</dt>
-    <dd>無料です。</dd>
-    <dt>どの大学でも使えますか？</dt>
-    <dd>大学名を入力すれば、どの大学でも使えます。スクショから読み取れる形式の課題ページであれば、学部や学年も問いません。</dd>
-    <dt>読み取りが間違っていたら？</dt>
-    <dd>登録する前に内容を確認する画面が出ます。違っていればキャンセルして送り直すか、日付を「10/15 13:00」のように送って直せます。</dd>
-    <dt>リマインドを止めたいときは？</dt>
-    <dd>「提出済み」と送ればその課題のお知らせは止まります。毎週の課題のリマインドは「ストップ」で個別に止められます。</dd>
+    <dt>お金は？</dt>
+    <dd>かかりません。</dd>
+    <dt>うちの大学でも使える？</dt>
+    <dd>最初に大学名を入れれば使えます。スクショで課題の内容と締切が読めるページなら大丈夫です。</dd>
+    <dt>毎週の課題のお知らせを止めたい</dt>
+    <dd>「ストップ」と送ると、課題ごとに止められます。</dd>
   </dl>
+  <p class="by">作った本人（大学生）が、自分の課題の管理に毎日使っています。</p>
 </div></section>
 
 <section class="cta"><div class="wrap">
-  <h2>次の締切から、LINEに任せよう</h2>
-  <p class="h2sub">友だち追加して、課題のスクショを1枚送るところから。</p>
-  <a class="btn line" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_bottom_add">LINEで友だち追加する</a>
+  <h2>次の課題から、送ってみてください</h2>
+  <a class="btn line" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_bottom_add">LINEで友だち追加</a>
 </div></section>
 </main>
 
