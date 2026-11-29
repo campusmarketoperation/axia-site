@@ -60,7 +60,7 @@ header .btn{padding:8px 16px;font-size:14px;border-radius:8px}
 .hero::before{content:"";position:absolute;width:760px;height:760px;border-radius:50%;border:2px solid rgba(255,255,255,.08);left:-300px;top:-380px}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:64px}
 .tag{display:inline-block;background:rgba(159,216,203,.16);color:var(--mint);font-weight:700;font-size:14px;border-radius:6px;padding:4px 12px;margin:0 0 18px}
-.hero h1{font-weight:900;font-size:clamp(38px,5.4vw,62px);line-height:1.25;margin:0 0 20px;letter-spacing:.01em}
+.hero h1{font-weight:900;font-size:clamp(34px,4.4vw,52px);line-height:1.25;margin:0 0 20px;letter-spacing:.01em}
 .hero h1 em{font-style:normal;color:var(--mint)}
 .hero .lead{color:#cfdbe8;font-size:17px;margin:0 0 26px;max-width:29em}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px;padding:0;list-style:none}
@@ -167,10 +167,9 @@ footer a{color:var(--sub);margin-right:16px}
 <main id="top">
 <div class="hero"><div class="wrap">
   <div>
-    <p class="tag">大学生あるある</p>
-    <h1>課題の締切、<br><em>スクショ1枚で。</em></h1>
-    <p class="lead">課題のページをスクショしてLINEに送るだけ。授業名と締切を読み取って覚えておき、締切が近づいたらLINEで教えてくれます。</p>
-    <ul class="pills"><li>無料</li><li>アプリ不要</li><li>ID・パスワード不要</li></ul>
+        <h1>課題の締切は、<br><em>LINEに覚えさせる。</em></h1>
+    <p class="lead">課題のページをスクショしてLINEに送っておくと、授業名と締切を読み取って覚えておき、締切が近づいたらLINEで教えてくれます。</p>
+    <p class="lead" style="margin-top:-12px">無料です。アプリも、大学のIDやパスワードもいりません。</p>
     <div class="actions">
       <a class="btn btn-line" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_hero_add">LINEで友だち追加</a>
       <a class="btn btn-ghost" href="#how">使い方を見る</a>
@@ -192,8 +191,8 @@ footer a{color:var(--sub);margin-right:16px}
   </div>
   <div>
     <h2 class="title">課題の連絡、<br>出てくる場所がバラバラ。</h2>
-    <p>大学のサイト、アプリ、メール、授業中に先生が言っただけのもの。全部を毎日チェックするのは、正直むずかしいです。</p>
-    <p>なので、見つけたその場でスクショしてLINEに送っておく。あとは締切が近づいたら向こうから知らせてくれる、という形にしました。</p>
+    <p>大学のサイト、アプリ、メール、授業中に先生が言っただけのもの。全部を毎日見るのは、なかなかできません。</p>
+    <p>なので、見つけたその場でスクショしてLINEに送っておく。あとは締切が近づいたら向こうから知らせてくれる、という作りにしました。</p>
   </div>
 </div></section>
 
@@ -224,18 +223,18 @@ footer a{color:var(--sub);margin-right:16px}
 <section id="share" class="share"><div class="wrap">
   <div>
     <h2 class="title">休んだ日の課題も、<br>同じ授業の人から届く。</h2>
-    <p class="sublead">誰かが課題を登録すると、同じ授業を取っている人にも自動で届きます。休んだ回や、聞き逃した課題に気づけるのがいちばん大きいところです。</p>
+    <p class="sublead">誰かが課題を登録すると、同じ授業を取っている人にも自動で届きます。休んだ回や、聞き逃した課題にも気づけます。</p>
   </div>
   <div class="flow" aria-label="共有の流れ">
     <div class="b b1">同じ授業の誰かが課題を登録<small>スクショを送って「はい」</small></div>
     <div class="arrow"></div>
-    <div class="b b2">あなたにも自動で届く<small>自分では何もしなくてOK</small></div>
+    <div class="b b2">同じ授業を取っている人にも届く<small>自分で登録していなくても届きます</small></div>
   </div>
 </div></section>
 
 <section class="cmds"><div class="wrap">
   <h2 class="title">LINEで送れる言葉</h2>
-  <p class="sublead">メニューを探さなくても、トークに送るだけで動きます。</p>
+  <p class="sublead">トークにこの言葉を送ると動きます。</p>
   <table>
     <tr><th><code>確認</code></th><td>登録している課題の一覧</td></tr>
     <tr><th><code>提出済み</code></th><td>出し終わった課題を完了にする</td></tr>
@@ -259,7 +258,7 @@ footer a{color:var(--sub);margin-right:16px}
 <div class="last"><div class="wrap">
   <div>
     <h2>次の課題から、<br>スクショを送ってみてください。</h2>
-    <p>無料・アプリ不要。LINEで友だち追加するだけで始められます。</p>
+    <p>LINEで友だち追加すれば、そのまま使えます。無料です。</p>
     <a class="btn btn-line" href="https://line.me/R/ti/p/@361cxhnw" data-cta="cta_bottom_add">LINEで友だち追加</a>
   </div>
   <div class="qrbox"><img src="/campus-task-ai/line-qr.png" alt="Campus Task AI のLINE友だち追加QRコード">スマホで読み取り</div>
