@@ -11,142 +11,285 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AkiBoard 掲載店募集｜今夜の空席を、近くのお客さんへ｜AXIA</title>
-<meta name="description" content="AkiBoard は、飲食店の「今夜の空き状況」をその場で公開し、近くにいるお客さんに届けるサービスです。大阪で最初の掲載店を募集しています。">
+<title>AkiBoard（アキボード）｜今夜空いてるお店が、すぐ分かる</title>
+<meta name="description" content="AkiBoard は、いま空いている居酒屋・バー・飲食店を近い順に見られるサービスです。お店はスマホからその日の空きを出すだけ。梅田から始めています。">
 <link rel="canonical" href="https://www.officialaxia.com/akiboard/">
-<link rel="icon" type="image/x-icon" href="/favicon.ico">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/akiboard/favicon.png">
+<link rel="apple-touch-icon" href="/akiboard/apple-touch-icon.png">
+<meta property="og:title" content="AkiBoard（アキボード）｜今夜空いてるお店が、すぐ分かる">
+<meta property="og:description" content="いま空いている飲食店を近い順に。お店はスマホから空きを出すだけ。">
+<meta property="og:image" content="https://www.officialaxia.com/akiboard/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1f2328;--sub:#5f6670;--line:#dde1e5;--gray:#f4f5f6;--ok:#16a34a;--few:#d97706}
-*{box-sizing:border-box}
-body{margin:0;font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.8;-webkit-text-size-adjust:100%}
-a{color:var(--ink)}
-:focus-visible{outline:3px solid var(--ok);outline-offset:2px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header{background:#fff;border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-header a{color:var(--ink);text-decoration:none}
-.brand{font-weight:700;letter-spacing:.08em}
-header nav{display:flex;align-items:center}
-header nav a{font-size:14px;margin-left:20px;color:var(--sub)}
-header nav a.nav-login{color:var(--ink);font-weight:700;border:1px solid var(--ink);border-radius:4px;padding:6px 14px;white-space:nowrap}
-header nav a.nav-login:hover{background:var(--ink);color:#fff}
-.hero{background:var(--gray);padding:56px 0 64px;border-bottom:1px solid var(--line)}
-.hero .wrap{display:grid;grid-template-columns:1fr 340px;gap:48px;align-items:center}
-.kind{color:var(--sub);font-size:14px;margin:0 0 10px}
-h1{font-size:clamp(28px,4.4vw,42px);line-height:1.35;margin:0 0 16px}
-.lead{font-size:17px;color:var(--sub);margin:0 0 28px;max-width:34em}
-.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:700;padding:13px 24px;border-radius:4px;text-decoration:none;margin:0 10px 10px 0;border:1px solid var(--ink)}
-.btn.ghost{background:#fff;color:var(--ink)}
-.btn.line{background:#06C755;border-color:#06C755}
-/* お客さん側の画面の見本 */
-.phone{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 12px 30px rgba(20,30,40,.08)}
-.phone .bar{display:flex;justify-content:space-between;font-size:13px;color:var(--sub);margin-bottom:10px}
-.shop{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
-.shop:last-child{margin-bottom:0}
-.shop .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.shop b{font-size:15px}
-.st{font-size:12px;font-weight:700;color:#fff;border-radius:999px;padding:2px 10px;white-space:nowrap}
-.st.ok{background:var(--ok)}.st.few{background:var(--few)}
-.shop .meta{font-size:13px;color:var(--sub);margin-top:4px}
-section{padding:64px 0}
-h2{font-size:26px;margin:0 0 8px}
-.h2sub{color:var(--sub);margin:0 0 32px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:4px;padding:22px}
-.card h3{font-size:17px;margin:0 0 6px}
-.card p{margin:0;color:var(--sub);font-size:15px}
-.num{display:inline-block;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;text-align:center;line-height:30px;font-weight:700;font-size:14px;margin-bottom:10px}
-.alt{background:var(--gray);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.list{margin:0;padding-left:1.2em}
-.list li{margin-bottom:8px}
-dl.faq dt{font-weight:700;margin-top:18px}
-dl.faq dd{margin:4px 0 0;color:var(--sub)}
-.cta{background:var(--gray);text-align:center;border-top:1px solid var(--line)}
-.note{font-size:13px;color:var(--sub)}
-footer{background:#fff;border-top:1px solid var(--line);color:var(--sub);font-size:13px;padding:28px 0}
-footer a{color:var(--sub);margin-right:18px}
-@media (max-width:760px){
-  .hero .wrap{grid-template-columns:1fr;gap:28px}
-  .grid{grid-template-columns:1fr}
-  header nav a:not(.keep){display:none}
-  header nav a{margin-left:12px}
-  section{padding:48px 0}
+:root{
+  --night:#1d1a2c;
+  --beer:#f08a24;
+  --amber:#c4581a;
+  --foam:#fff4df;
+  --ok:#22c55e;
+  --few:#f59e0b;
+  --ink:#2a2420;
+  --sub:#6d635b;
+  --line:#ece3d6;
 }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.85;-webkit-text-size-adjust:100%}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--beer);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 
-.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.steps li{display:grid;grid-template-columns:3em 1fr;gap:8px;padding:18px 0;border-bottom:1px solid var(--line)}
-.steps li b{font-size:20px}
-.steps h3{margin:0 0 2px;font-size:17px}
+header{position:sticky;top:0;z-index:20;background:rgba(29,26,44,.94);backdrop-filter:blur(8px);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{width:26px;height:auto}
+.logo span{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:21px;letter-spacing:.02em}
+header nav{display:flex;align-items:center;gap:8px}
+header nav .links a{color:#d8d3e6;text-decoration:none;font-size:14px;margin-right:18px}
+header nav .links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;font-weight:700;text-decoration:none;border-radius:999px;padding:13px 26px;border:2px solid transparent;white-space:nowrap;font-size:15px;line-height:1.3}
+.btn-beer{background:var(--beer);color:#fff}
+.btn-beer:hover{background:#e47a12}
+.btn-out{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-out:hover{border-color:#fff}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-line{background:#06C755;color:#fff}
+header .btn{padding:8px 16px;font-size:13px}
+
+.hero{background:radial-gradient(1200px 520px at 75% 10%,#3a2f4f 0%,var(--night) 60%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-top:64px}
+.hero-copy{padding-bottom:72px}
+.hero h1{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:clamp(40px,5.8vw,68px);line-height:1.2;margin:0 0 22px}
+.hero h1 span{display:block;color:var(--beer)}
+.hero .lead{color:#d8d3e6;font-size:17px;margin:0 0 30px;max-width:30em}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero .area{margin:26px 0 0;font-size:14px;color:#b7b0c9}
+.hero .area b{color:#fff}
+
+.phone{width:min(330px,100%);margin:0 auto;background:#0f0d18;border-radius:38px;padding:12px;box-shadow:0 30px 80px rgba(0,0,0,.45);transform:translateY(40px)}
+.screen{background:#fff;border-radius:28px;overflow:hidden;color:var(--ink);font-size:13px}
+.s-top{display:flex;align-items:center;justify-content:space-between;padding:14px 14px 8px}
+.s-top b{display:flex;align-items:center;gap:6px;font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:17px}
+.s-top b img{width:16px}
+.s-top .near{font-size:12px;background:#f5f1ea;border-radius:999px;padding:3px 10px}
+.live{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--sub);padding:0 14px 6px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok)}
+@media (prefers-reduced-motion:no-preference){.dot{animation:ping 2s ease-out 3}}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(34,197,94,.6)}70%,100%{box-shadow:0 0 0 8px rgba(34,197,94,0)}}
+.chips{display:flex;gap:6px;overflow:hidden;padding:4px 14px 10px}
+.chip{flex:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:12px;color:var(--sub)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.cards{background:#faf7f2;padding:10px;display:flex;flex-direction:column;gap:8px}
+.card{background:#fff;border-radius:14px;padding:11px 12px;box-shadow:0 1px 0 var(--line)}
+.card .r1{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.card .nm{font-weight:700;font-size:14px}
+.pill{font-size:11px;font-weight:700;color:#fff;border-radius:999px;padding:2px 9px;white-space:nowrap}
+.pill.ok{background:var(--ok)}.pill.few{background:var(--few)}
+.card .r2{color:var(--sub);font-size:12px;margin-top:3px}
+.seats{display:flex;gap:5px;margin-top:7px;flex-wrap:wrap}
+.seats span{font-size:11px;background:var(--foam);color:var(--amber);border-radius:6px;padding:1px 7px;font-weight:700}
+.memo{margin-top:6px;font-size:12px;background:#f5f1ea;border-radius:8px;padding:4px 8px}
+
+section{padding:96px 0}
+.sec-title{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:clamp(28px,3.6vw,40px);line-height:1.4;margin:0 0 14px}
+.sec-lead{color:var(--sub);font-size:17px;margin:0 0 44px;max-width:34em}
+.side{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;color:var(--amber);margin:0 0 12px}
+.side img{width:18px}
+
+.guest{background:var(--foam)}
+.guest .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.point{background:#fff;border-radius:22px;padding:28px 26px;border:1px solid #f3e4c8}
+.point .em{font-size:30px;line-height:1;margin-bottom:12px}
+.point h3{font-family:"Zen Maru Gothic",sans-serif;font-size:20px;margin:0 0 8px}
+.point p{margin:0;color:var(--sub);font-size:15px}
+.guest .go{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.guest .go p{margin:0;color:var(--sub);font-size:14px}
+
+.store .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.store .phone{transform:none;background:#2a2420}
+.adm{padding:16px 14px 18px}
+.adm .h{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.adm .h b{font-family:"Zen Maru Gothic",sans-serif;font-size:16px}
+.adm .h span{font-size:11px;color:var(--sub)}
+.adm .lbl{font-size:12px;color:var(--sub);margin:10px 0 6px}
+.row{display:flex;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px}
+.row .ctr{display:flex;align-items:center;gap:10px;font-weight:700}
+.row .ctr i{font-style:normal;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--sub);font-weight:400}
+.field{border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:12px}
+.pub{margin-top:12px;background:var(--beer);color:#fff;text-align:center;font-weight:700;border-radius:12px;padding:11px}
+.ext{margin-top:8px;border:1px solid var(--ok);color:#15803d;text-align:center;font-weight:700;border-radius:12px;padding:9px;font-size:13px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{position:relative;padding:0 0 26px 58px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:18px}
+.steps li::after{content:"";position:absolute;left:19px;top:44px;bottom:6px;width:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps h3{margin:6px 0 4px;font-size:18px}
 .steps p{margin:0;color:var(--sub);font-size:15px}
-.prose{max-width:38em}
-.prose p{margin:0 0 14px}
-.by{font-size:14px;color:var(--sub);border-left:3px solid var(--line);padding-left:12px;margin:24px 0 0}
+.store .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+
+.why{background:var(--night);color:#e9e5f3}
+.why .wrap{display:grid;grid-template-columns:220px 1fr;gap:48px;align-items:start}
+.why img{width:180px;border-radius:40px;box-shadow:0 16px 40px rgba(240,138,36,.25)}
+.why p{margin:0 0 16px;max-width:36em;font-size:16px}
+.why .by{color:#b7b0c9;font-size:14px;margin-top:22px}
+
+.faq .cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.faq h3{font-family:"Zen Maru Gothic",sans-serif;font-size:19px;margin:0 0 6px}
+.faq dl{margin:0}
+.faq dt{font-weight:700;margin-top:18px}
+.faq dd{margin:4px 0 0;color:var(--sub)}
+
+.last{background:var(--foam);padding:72px 0}
+.last .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.last .box{background:#fff;border-radius:24px;padding:32px;border:1px solid #f3e4c8}
+.last h3{font-family:"Zen Maru Gothic",sans-serif;font-size:22px;margin:0 0 8px}
+.last p{color:var(--sub);margin:0 0 20px}
+.last .btns{display:flex;flex-wrap:wrap;gap:10px}
+
+footer{background:var(--night);color:#a9a2bd;font-size:13px;padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#d8d3e6;margin-right:16px}
+
+@media (max-width:900px){
+  header nav .links{display:none}
+  .hero .wrap{grid-template-columns:1fr;padding-top:44px}
+  .hero-copy{padding-bottom:8px}
+  .guest .grid{grid-template-columns:1fr}
+  .store .wrap{grid-template-columns:1fr;gap:40px}
+  .store .phone{order:2}
+  .why .wrap{grid-template-columns:1fr;gap:24px}
+  .why img{width:110px;border-radius:26px}
+  .faq .cols{grid-template-columns:1fr;gap:12px}
+  .last .wrap{grid-template-columns:1fr}
+  section{padding:72px 0}
+}
+@media (max-width:480px){
+  .wrap{padding:0 16px}
+  header .btn-beer{display:none}
+  .btn{padding:12px 20px}
+}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <a class="brand" href="/">AXIA</a>
-  <nav><a href="#how">使い方</a><a href="#why">作った理由</a><a href="#faq">よく聞かれること</a><a class="keep" href="https://www.akiboard.jp/">お客さん向けページ</a><a class="nav-login keep" href="https://www.akiboard.jp/store">店舗ログイン</a></nav>
+  <a class="logo" href="#top"><img src="/akiboard/mark.png" alt=""><span>AkiBoard</span></a>
+  <nav>
+    <div class="links"><a href="#guest">食べに行く人へ</a><a href="#store">お店の方へ</a><a href="#faq">よく聞かれること</a></div>
+    <a class="btn btn-out" href="https://www.akiboard.jp/store">店舗ログイン</a>
+    <a class="btn btn-beer" href="https://www.akiboard.jp/" data-cta="ab_header_open">空いてる店を見る</a>
+  </nav>
 </div></header>
 
-<main>
+<main id="top">
 <div class="hero"><div class="wrap">
-  <div>
-    <h1>「今日、空いてます」を<br>近くにいる人に。</h1>
-    <p class="lead">AkiBoard（アキボード）は、飲食店がその日の空き状況をスマホから出して、近くで店を探している人に見てもらうためのサービスです。キャンセルが出た夜や、予約が少ない平日に使ってもらうことを考えて作っています。</p>
-    <a class="btn" href="https://www.akiboard.jp/store" data-cta="akiboard_signup">店舗を登録する</a><a class="btn line" href="https://lin.ee/i9Oq13e" data-cta="akiboard_line">LINEで話を聞く</a>
+  <div class="hero-copy">
+    <h1>今夜、<span>どこ空いてる？</span></h1>
+    <p class="lead">AkiBoard（アキボード）は、いま空いている居酒屋やバーを近い順に見られるサービスです。お店がその場で出している空きなので、「行ってみたら満席」が起きにくくなります。</p>
+    <div class="actions">
+      <a class="btn btn-beer" href="https://www.akiboard.jp/" data-cta="ab_hero_open">空いてる店を見る</a>
+      <a class="btn btn-out" href="#store">お店の方はこちら</a>
+    </div>
+    <p class="area">いまは <b>梅田</b> から始めています。会員登録もアプリもいりません。</p>
   </div>
-  <div class="phone" role="img" aria-label="お客さんの画面の見本。近くのお店が近い順に並び、空きありや残りわずかと表示されている">
-    <div class="bar"><span>近い順</span><span>いま空いているお店</span></div>
-    <div class="shop"><div class="top"><b>大衆酒場 〇〇</b><span class="st ok">空きあり</span></div><div class="meta">徒歩3分・2名席 2卓・22時まで受付</div></div>
-    <div class="shop"><div class="top"><b>炭火焼鳥 △△</b><span class="st few">残りわずか</span></div><div class="meta">徒歩6分・カウンター 3席</div></div>
-    <div class="shop"><div class="top"><b>ビストロ □□</b><span class="st ok">空きあり</span></div><div class="meta">徒歩9分・4名席 1卓・ワイン1杯サービス</div></div>
+  <div class="phone" role="img" aria-label="AkiBoardの利用者画面の見本。居酒屋が近い順に並び、空きありや残りわずか、空いている席の種類が表示されている">
+    <div class="screen">
+      <div class="s-top"><b><img src="/akiboard/mark.png" alt="">AkiBoard</b><span class="near">📍 近い順</span></div>
+      <div class="live"><span class="dot"></span>お店がいま出している空き状況です</div>
+      <div class="chips"><span class="chip">すべて</span><span class="chip on">🍺 居酒屋</span><span class="chip">🥂 バー</span><span class="chip">🍜 ラーメン</span><span class="chip">☕ カフェ</span></div>
+      <div class="cards">
+        <div class="card"><div class="r1"><span class="nm">大衆酒場 〇〇</span><span class="pill ok">空きあり</span></div><div class="r2">徒歩3分・22:30まで受付</div><div class="seats"><span>2名席 ×2</span><span>4名席 ×1</span></div></div>
+        <div class="card"><div class="r1"><span class="nm">炭火焼鳥 △△</span><span class="pill few">残りわずか</span></div><div class="r2">徒歩6分・23:00まで受付</div><div class="seats"><span>カウンター ×3</span></div><div class="memo">ハイボール2杯目まで半額です</div></div>
+        <div class="card"><div class="r1"><span class="nm">立ち飲み □□</span><span class="pill ok">空きあり</span></div><div class="r2">徒歩8分・24:00まで受付</div><div class="seats"><span>カウンター ×6</span></div></div>
+      </div>
+    </div>
   </div>
 </div></div>
 
-<section id="how"><div class="wrap">
-  <h2>お店側の操作</h2>
-  <p class="h2sub">営業中に手が空いたとき、スマホで済ませられるようにしています。</p>
-  <ol class="steps">
-    <li><b>1</b><div><h3>店舗を登録する</h3><p>メールアドレスで登録して、店名と住所を入れます。住所は、お客さんの画面で近い順に並べるのに使います。</p></div></li>
-    <li><b>2</b><div><h3>その日の空きを入れて公開する</h3><p>2名席が何卓、カウンターが何席、何時まで受け付けるか、ひとことメモ。入れたら「今すぐ公開する」を押します。</p></div></li>
-    <li><b>3</b><div><h3>埋まったら取り消す</h3><p>まだ空いていれば1時間延長、埋まったら公開を取り消し。予約サイトのような在庫の管理はありません。</p></div></li>
-  </ol>
+<section id="guest" class="guest"><div class="wrap">
+  <p class="side"><img src="/akiboard/mark.png" alt="">食べに行く人へ</p>
+  <h2 class="sec-title">電話で確かめなくても、<br>入れる店が分かる。</h2>
+  <p class="sec-lead">二軒目を探しているとき、予約なしで入れる店を探しているとき。開けば、いま入れるお店だけが並んでいます。</p>
+  <div class="grid">
+    <div class="point"><div class="em">📍</div><h3>近い順に並ぶ</h3><p>位置情報をオンにすると、いる場所から近いお店が上に来ます。歩いて何分かも出ます。</p></div>
+    <div class="point"><div class="em">🪑</div><h3>どの席が空いてるか</h3><p>2名席が何卓、カウンターが何席、何時まで入れるか。人数に合うかがその場で分かります。</p></div>
+    <div class="point"><div class="em">🍺</div><h3>ジャンルで絞れる</h3><p>居酒屋、バー、ラーメン、カフェ、レストラン。気分に合わせて切り替えられます。</p></div>
+  </div>
+  <div class="go"><a class="btn btn-beer" href="https://www.akiboard.jp/" data-cta="ab_guest_open">いま空いてる店を見る</a><p>ブラウザでそのまま開けます。</p></div>
 </div></section>
 
-<section id="why" class="alt"><div class="wrap prose">
-  <h2>作った理由</h2>
-  <p>飲食店には「今日は空いてるのにな」という夜があります。InstagramやXに「本日空いてます」と出しても、見てくれるのはもともとのフォロワーで、いま店の近くを歩いている人にはなかなか届きません。</p>
-  <p>反対に、二軒目を探している人や、仕事帰りにふらっと入れる店を探している人は、「今から入れる店」を知る方法がありません。その間をつなぐ、いちばんシンプルな形として作ったのが AkiBoard です。</p>
-  <p class="by">作っている人：谷屋 海斗（AXIA）。大阪で、まだ掲載店がゼロのところから始めています。</p>
+<section id="store" class="store"><div class="wrap">
+  <div class="phone" role="img" aria-label="AkiBoardの店舗管理画面の見本。席の種類ごとに空いている卓数を入れて、今すぐ公開するボタンを押す">
+    <div class="screen adm">
+      <div class="h"><b>今夜の空き状況</b><span>店舗管理</span></div>
+      <div class="lbl">席の種類と卓数</div>
+      <div class="row"><span>2名席</span><span class="ctr"><i>−</i>2<i>＋</i></span></div>
+      <div class="row"><span>4名席</span><span class="ctr"><i>−</i>1<i>＋</i></span></div>
+      <div class="row"><span>カウンター</span><span class="ctr"><i>−</i>0<i>＋</i></span></div>
+      <div class="lbl">受付時間</div>
+      <div class="field">22:30 まで</div>
+      <div class="lbl">ひとことメモ（任意）</div>
+      <div class="field">ハイボール2杯目まで半額です</div>
+      <div class="pub">今すぐ公開する</div>
+      <div class="ext">まだ空いてる（1時間延長）</div>
+    </div>
+  </div>
+  <div>
+    <p class="side"><img src="/akiboard/mark.png" alt="">お店の方へ</p>
+    <h2 class="sec-title">空いた日に、<br>スマホから出すだけ。</h2>
+    <p class="sec-lead">キャンセルが出た夜、予約が少ない平日。「今日空いてます」を、いまお店の近くにいる人に届けます。</p>
+    <ol class="steps">
+      <li><h3>店舗を登録する</h3><p>メールアドレスで登録して、店名と住所を入れます。住所はお客さんの画面で近い順に並べるのに使います。</p></li>
+      <li><h3>空きを入れて公開する</h3><p>席の種類ごとに空いている卓数、受付時間、ひとことメモ。入れたら「今すぐ公開する」を押すだけです。</p></li>
+      <li><h3>まだ空いていたら延長、埋まったら取り消し</h3><p>ボタン1つで1時間延長できます。予約サイトのような在庫の管理はありません。</p></li>
+    </ol>
+    <div class="acts"><a class="btn btn-ink" href="https://www.akiboard.jp/store" data-cta="ab_store_signup">店舗を登録する</a><a class="btn btn-line" href="https://lin.ee/i9Oq13e" data-cta="ab_store_line">LINEで話を聞く</a></div>
+  </div>
 </div></section>
 
-<section id="faq"><div class="wrap">
-  <h2>よく聞かれること</h2>
-  <dl class="faq">
-    <dt>お金はかかる？</dt>
-    <dd>最初の掲載店を探している段階なので、条件は登録の前にLINEで直接お伝えします。知らないうちに料金が発生することはありません。</dd>
-    <dt>予約まで受け付ける？</dt>
-    <dd>今は「空いている」と知らせるところまでです。お客さんはお店に電話するか、そのまま来店します。</dd>
-    <dt>毎日入れないといけない？</dt>
-    <dd>いいえ。出したい日だけで大丈夫です。</dd>
-    <dt>大阪以外のお店は？</dt>
-    <dd>今は大阪市内から始めていますが、ほかの地域でも相談してください。</dd>
-  </dl>
+<section class="why"><div class="wrap">
+  <img src="/akiboard/logo.png" alt="AkiBoardのロゴ">
+  <div>
+    <h2 class="sec-title">作った理由</h2>
+    <p>飲食店には「今日は空いてるのにな」という夜があります。InstagramやXに「本日空いてます」と出しても、見てくれるのはもともとのフォロワーで、いま店の近くを歩いている人にはなかなか届きません。</p>
+    <p>反対に、二軒目を探している人や、仕事帰りにふらっと入れる店を探している人には、「今から入れる店」を知る方法がありません。その間をつなぐ、いちばんシンプルな形として作ったのが AkiBoard です。</p>
+    <p class="by">作っている人：谷屋 海斗（AXIA）。大阪・梅田で、載せてくれるお店を一軒ずつ探しているところです。</p>
+  </div>
 </div></section>
 
-<section class="cta"><div class="wrap">
-  <h2>気になったら、LINEで一言ください</h2>
-  <p class="h2sub">登録の前に、画面を見せながら説明します。</p>
-  <a class="btn" href="https://www.akiboard.jp/store" data-cta="akiboard_signup_bottom">店舗を登録する</a><a class="btn line" href="https://lin.ee/i9Oq13e" data-cta="akiboard_line_bottom">LINEで話を聞く</a>
-  <p class="note">お客さん向けの画面は <a href="https://www.akiboard.jp/">akiboard.jp</a> です。</p>
+<section id="faq" class="faq"><div class="wrap">
+  <h2 class="sec-title">よく聞かれること</h2>
+  <div class="cols">
+    <div>
+      <h3>🍺 食べに行く人</h3>
+      <dl>
+        <dt>お金はかかる？</dt><dd>かかりません。登録もいりません。</dd>
+        <dt>予約できる？</dt><dd>予約の機能はありません。気になるお店があれば、そのまま行くか電話してみてください。</dd>
+        <dt>お店が出てこない</dt><dd>その時間に空きを出しているお店だけが並びます。まだ始めたばかりで掲載店が少ないので、時間をおいてまた開いてみてください。</dd>
+      </dl>
+    </div>
+    <div>
+      <h3>🏮 お店の方</h3>
+      <dl>
+        <dt>お金はかかる？</dt><dd>最初の掲載店を探している段階なので、条件は登録の前にLINEで直接お伝えします。知らないうちに料金が発生することはありません。</dd>
+        <dt>毎日入れないといけない？</dt><dd>いいえ。出したい日だけで大丈夫です。</dd>
+        <dt>梅田以外のお店は？</dt><dd>大阪市内なら相談してください。ほかの地域も、話を聞かせてもらえたらうれしいです。</dd>
+      </dl>
+    </div>
+  </div>
 </div></section>
+
+<div class="last"><div class="wrap">
+  <div class="box"><h3>今夜のお店を探す</h3><p>いま空いているお店が、近い順に並んでいます。</p><div class="btns"><a class="btn btn-beer" href="https://www.akiboard.jp/" data-cta="ab_last_open">空いてる店を見る</a></div></div>
+  <div class="box"><h3>お店を載せる</h3><p>登録の前に、画面を見せながら説明します。</p><div class="btns"><a class="btn btn-ink" href="https://www.akiboard.jp/store" data-cta="ab_last_signup">店舗を登録する</a><a class="btn btn-line" href="https://lin.ee/i9Oq13e" data-cta="ab_last_line">LINEで話を聞く</a></div></div>
+</div></div>
 </main>
 
 <footer><div class="wrap">
-  <a href="/">AXIA トップ</a><a href="/privacy/">プライバシーポリシー</a><a href="/terms/">利用規約</a><a href="/tokushoho/">特定商取引法に基づく表記</a>
-  <p>© 2026 AXIA</p>
+  <div><a href="/">AXIA トップ</a><a href="/privacy/">プライバシーポリシー</a><a href="/terms/">利用規約</a><a href="/tokushoho/">特定商取引法に基づく表記</a></div>
+  <span>AkiBoard © 2026 AXIA</span>
 </div></footer>
 </body>
 </html>
