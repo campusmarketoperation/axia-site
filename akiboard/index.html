@@ -171,6 +171,14 @@ footer a{color:#d8d3e6;margin-right:16px}
   header .btn-beer{display:none}
   .btn{padding:12px 20px}
 }
+
+.movies{background:var(--night);color:#fff}
+.movies .sec-lead{color:#d8d3e6}
+.mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:40px;justify-content:start}
+.mgrid figure{margin:0}
+.mgrid video{width:100%;aspect-ratio:9/16;border-radius:24px;background:#000;display:block;border:6px solid #0f0d18}
+.mgrid figcaption{margin-top:10px;font-weight:700;color:#d8d3e6}
+@media (max-width:700px){.mgrid{grid-template-columns:repeat(2,1fr);gap:14px}}
 </style>
 </head>
 <body>
@@ -246,6 +254,15 @@ footer a{color:#d8d3e6;margin-right:16px}
       <li><h3>まだ空いていたら延長、埋まったら取り消し</h3><p>ボタン1つで1時間延長できます。予約サイトのような在庫の管理はありません。</p></li>
     </ol>
     <div class="acts"><a class="btn btn-ink" href="https://www.akiboard.jp/store" data-cta="ab_store_signup">店舗を登録する</a><a class="btn btn-line" href="https://lin.ee/i9Oq13e" data-cta="ab_store_line">LINEで話を聞く</a></div>
+  </div>
+</div></section>
+
+<section class="movies"><div class="wrap">
+  <h2 class="sec-title">動画で見る</h2>
+  <p class="sec-lead">食べに行く人向けと、お店の方向けの2本です（音声なし）。</p>
+  <div class="mgrid">
+    <figure><video controls muted playsinline preload="none" poster="/akiboard/ad-guest.jpg"><source src="/akiboard/ad-guest.mp4" type="video/mp4"></video><figcaption>食べに行く人へ（15秒）</figcaption></figure>
+    <figure><video controls muted playsinline preload="none" poster="/akiboard/ad-store.jpg"><source src="/akiboard/ad-store.mp4" type="video/mp4"></video><figcaption>お店の方へ（17秒）</figcaption></figure>
   </div>
 </div></section>
 
