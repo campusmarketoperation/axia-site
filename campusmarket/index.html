@@ -57,7 +57,7 @@ header nav .links a:hover{color:var(--ink)}
 .btn-w{border-color:rgba(255,255,255,.6);color:#fff}
 header .btn{padding:8px 18px;font-size:14px}
 
-.hero{background:linear-gradient(140deg,var(--blue) 0%,var(--violet) 100%);color:#fff;overflow:hidden}
+.hero{background:var(--blue);color:#fff;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:64px}
 .hero h1{font-weight:900;font-size:clamp(38px,5.4vw,62px);line-height:1.25;margin:0 0 20px}
 .hl{background:linear-gradient(transparent 62%,rgba(255,212,59,.85) 62%);padding:0 .08em}
@@ -115,7 +115,7 @@ section{padding:96px 0}
 .faq dt{font-weight:700;margin-top:22px;font-size:17px}
 .faq dd{margin:4px 0 0;color:var(--sub)}
 
-.last{background:linear-gradient(140deg,var(--blue),var(--violet));color:#fff;text-align:center;padding:84px 0}
+.last{background:var(--blue);color:#fff;text-align:center;padding:84px 0}
 .last img{width:120px;margin:0 auto 16px;background:#fff;border-radius:24px;padding:12px}
 .last h2{font-weight:900;font-size:clamp(26px,3.2vw,36px);margin:0 0 8px;line-height:1.4}
 .last p{color:#e4e6ff;margin:0 0 26px}
@@ -152,13 +152,9 @@ footer a{color:var(--sub);margin-right:16px}
 <main id="top">
 <div class="hero"><div class="wrap">
   <div>
-    <h1>大学生だけの、<br><span class="hl">学内フリマ。</span></h1>
+    <h1>大学生だけの、<br>学内フリマ。</h1>
     <p class="lead">教科書は同じ授業を取っていた先輩から。家具や家電は、卒業して引っ越す先輩から。CampusMarket は、同じ大学や近くの大学の学生どうしで売り買いできるフリマアプリです。</p>
-    <ul class="checks">
-      <li>登録・出品・閲覧は無料</li>
-      <li>大学のメールで本人確認</li>
-      <li>受け渡しはキャンパスで。代金は運営があずかる</li>
-    </ul>
+    <p class="lead" style="margin-top:-8px">登録も出品も無料。大学のメールで本人確認をしていて、受け渡しはキャンパスで。代金は運営があずかります。</p>
     <div class="actions">
       <a class="btn btn-y" href="https://campusmarket-3f579.web.app/" data-cta="cm_hero_open">CampusMarket を開く</a>
       <a class="btn btn-w" href="#sell">出品のしかた</a>
@@ -170,7 +166,7 @@ footer a{color:var(--sub);margin-right:16px}
 </div></div>
 
 <section id="sell" class="sell"><div class="wrap">
-  <h2 class="title">出品は3ステップ。<br>いらない物が、お金に。</h2>
+  <h2 class="title">写真を撮って、<br>値段を決めて、出す。</h2>
   <p class="sublead">使い終わった教科書も、持っていけない家具も。スマホで写真を撮れば、その場で出せます。</p>
   <ol class="steps">
     <li><div class="n">1</div><h3>写真を撮る</h3><p>商品の写真と、ひとこと説明。教科書なら授業名を入れておくと、その授業を取る人に見つけてもらえます。</p></li>
@@ -182,7 +178,7 @@ footer a{color:var(--sub);margin-right:16px}
 
 <section id="safe" class="safe"><div class="wrap">
   <div>
-    <h2 class="title">学生だけだから、<br>安心して使える。</h2>
+    <h2 class="title">相手は、<br>同じ大学の学生です。</h2>
     <p class="sublead">知らない人とのやり取りが不安で、フリマアプリを使っていない人にも使ってほしくて、こういう形にしています。</p>
   </div>
   <ul>
@@ -193,10 +189,10 @@ footer a{color:var(--sub);margin-right:16px}
 </div></section>
 
 <section class="uses"><div class="wrap">
-  <h2 class="title">こんなときに。</h2>
-  <p class="sublead">春は大学の中でいちばん物が動く季節です。</p>
+  <h2 class="title">春は、大学の中で<br>いちばん物が動く時期です。</h2>
+  <p class="sublead">卒業する人と入学する人が入れ替わるので、教科書も家具も行き場が生まれます。</p>
   <div class="grid">
-    <div class="use book"><p class="q">その教科書、<br><span>来年も使う？</span></p><p>授業名でも探せるので、次にその授業を取る後輩に見つけてもらえます。新品で買うより安く手に入って、売る側はお金に変わります。</p></div>
+    <div class="use book"><p class="q">その教科書、<br><span>来年も使う？</span></p><p>授業名でも探せるので、次にその授業を取る後輩に見つけてもらえます。買う側は新品より安く、売る側は捨てずに済みます。</p></div>
     <div class="use home"><p class="q">卒業・引っ越し。<br><span>その冷蔵庫、どうする？</span></p><p>粗大ゴミに出すとお金がかかることも。4月から一人暮らしを始める新入生に、学生価格で譲れます。</p></div>
   </div>
 </div></section>
